@@ -17,14 +17,16 @@ Der Hauptgrund für das Entwickeln eines MVP ist das Minimieren von Risiko. Wenn
 
 ## Product Vision Board
 Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwicklung zum Ausdruck. Mit Hilfe eines Product Vision Board kann dieses Ziel sowie die wichtigsten Informationen zur Erreichung des Ziels gut sichtbar festgehalten werden.
+![Product Vision Board](https://s29.postimg.org/g9anacwxz/Product_Vision_Board.jpg)
 
 ## Lean Canvas Model
 Das Business Model Canvas  (kurz: BMC) hat sich zum Mittel der Wahl entwickelt, um das Geschäftsmodell und eine Startup Idee zu visualisieren und zu testen, ob diese auch unternehmerisch sinnvoll ist. Jede Idee braucht ein funktionierendes Geschäftsmodell, wenn sie sich langfristig halten und möglichst viele Menschen erreichen möchte.
+![Lean Canvas Model](https://s11.postimg.org/hr0v8ydyb/Lean_Canvas.jpg)
 
 ## Value Proposition Canvas
 Der Value Proposition Canvas (kurz:VPC) liefert eine zusätzliche kundenzentrierte Komponente für den Business Model Canvas. Im Fokus liegt nun die Schöpfung von Wert und Nutzen für den Kunden.
 Hierbei werden die Zielgruppe systematisch betrachtet und es kann daher zielgerichtet auf Probleme und Bedürfnisse eingegangen werden. Der Canvas kann des Weiteren auch zur Analyse von Zielgruppen verwendet werden.
-
+![Value Proposition Canvas](https://s23.postimg.org/wc4iazx2j/Value_Proposition_Canvas.jpg)
 
 ## Business Process Modeling
 
