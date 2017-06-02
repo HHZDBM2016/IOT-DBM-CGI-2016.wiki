@@ -26,7 +26,14 @@ xxxxxxxxxxxxxxx
 xxxxxxxxxxxxxxx
 
 ## Business Process Modeling
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+
+Das BPM Modell zur Happy Sleeping Technologie ist in die vier Lanes IoT-Nutzer, Smartphone (Auslöser), Cloud-Plattform (Bluemix) und Smartphone II (Empfänger) aufgeteilt. 
+
+Vor dem zu Bett gehen konfiguriert Emma, die alleinerziehende Mutter, die Applikation Happy Sleeping auf ihrem Auslöser-Smartphone und platziert dies an der ungeschützten Terrassentüre. Fortan ist dieses Smartphone im Stand-By-Modus aktiv, um mit der eingebauten Sensorik auf Ereignisse zu reagieren (z. B. Türe geht auf, Smartphone wird gekippt). Die Bewegungsinformationen werden an die Plattform Bluemix übermittelt. Dort findet eine Auswertung der übermittelten Daten statt. Anschließend entscheidet ein Algorithmus darüber, ob es sich um ein positives oder negatives Ereignis handelt. Bei einem positiven Ergebnis sendet die Plattform Bluemix automatisch eine Aufforderung an das Empfänger-Smartphone. Hierbei handelt es sich um eine Push-Notification (Alarm). Daraufhin reagiert das Empfänger-Smartphone. Emma wacht auf und tötet unmittelbar den Einbrecher. Alle schauen sich an und sind glücklich. 
+
+
+
+
 
 # Design Prinzipien
 ## Design Prinzipien für IoT Anwendungen
