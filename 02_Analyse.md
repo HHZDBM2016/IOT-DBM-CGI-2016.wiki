@@ -11,6 +11,9 @@
 ![](https://s12.postimg.org/xlbmv9e9p/Bildschirmfoto_2017-06-02_um_16.24.01.png)
 <b> Quelle: </b> [Statista] https://de.statista.com/statistik/studie/id/34576/dokument/marktprognosen-zum-internet-der-dinge-statista-dossier/
 
+# Studien Nutzung von Smartphones 
+
+Studien wie viele Smartphones gibt es? Wie viele Abschlüsse? Wie viele hat jeder? Hochrechnnen? Eigene Umfrage?
 
 # Benchmarking
 
