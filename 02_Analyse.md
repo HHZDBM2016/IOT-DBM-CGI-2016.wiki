@@ -18,6 +18,6 @@ Ein Smartphone weiß, im Gegensatz zu seinen Vorgängern von vor ein paar Jahren
 
 "Wenn Sie also zum Beispiel das Smartphone ans Ohr halten, dann schaltet sich der Bildschirm aus – und nimmt auch keine Eingaben mehr entgegen. Wenn Sie von drinnen nach draußen gehen, dann wird automatisch der Bildschirm heller, um sich besser gegen das Sonnenlicht durchsetzen zu können. Wenn Sie sich in der Nähe von Freunden oder von Geschäften mit Sonderangeboten befinden, dann macht das Smartphone Sie darauf aufmerksam. Und nicht zuletzt können Sie durch Neigen des Smartphones eine Vielzahl von Spielen wesentlich intuitiver und bequemer steuern, als wenn Sie dazu auf den Bildschirm tippen müssten."
 
-Quelle: Wahre Sensibelchen: ein Überblick über wirklich alle Handy-Sensoren – auch über kaum bekannte http://androidmag.de/report/ein-wahres-sensibelchen-handy-sensoren/
+_Quelle: Wahre Sensibelchen: ein Überblick über wirklich alle Handy-Sensoren – auch über kaum bekannte http://androidmag.de/report/ein-wahres-sensibelchen-handy-sensoren/_
 
 
