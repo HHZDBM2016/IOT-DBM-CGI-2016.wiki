@@ -6,8 +6,9 @@
 * Projektaufgabe
 
 > Analyse des Problems
-* Sensoren im Handy?
-* Nutzung als Sicherheitstool
+* Studien zur Entwicklung von IoT
+* Benchmarking 
+* Sicherheitsrelevante Rahmenbedingungen der Zukunft
 
 > Design und Entwicklung des Produkts
 * Geschäftsidee
