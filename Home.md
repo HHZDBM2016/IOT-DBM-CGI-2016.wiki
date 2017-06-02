@@ -10,11 +10,9 @@
 * Nutzung als Sicherheitstool
 
 > Design und Entwicklung des Produkts
-* Use Case
-* Lean Canvas
-* Value Proposition Canvas
-* MVP
-* BPM
+* Geschäftsidee
+* Minimum Value Product
+* Business Process Model
 * Design Principles
 * IoT Architektur
 * Geschäftsrelevanter Wert
