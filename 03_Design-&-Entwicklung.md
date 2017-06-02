@@ -22,7 +22,7 @@ Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwickl
 Das Business Model Canvas  (kurz: BMC) hat sich zum Mittel der Wahl entwickelt, um das Geschäftsmodell und eine Startup Idee zu visualisieren und zu testen, ob diese auch unternehmerisch sinnvoll ist. Jede Idee braucht ein funktionierendes Geschäftsmodell, wenn sie sich langfristig halten und möglichst viele Menschen erreichen möchte.
 
 ## Value Proposition Canvas
-Der Value Proposition Canvas (kurz:VPC) liefert eine zusätzliche kundenzentrierte Komponente für das Business Model Canvas. Im Fokus liegt nun die Schöpfung von Wert und Nutzen für den Kunden.
+Der Value Proposition Canvas (kurz: VPC) liefert eine zusätzliche kundenzentrierte Komponente für das Business Model Canvas. Im Fokus liegt nun die Schöpfung von Wert und Nutzen für den Kunden.
 Hierbei werden die Zielgruppe systematisch betrachtet und es kann daher zielgerichtet auf Probleme und Bedürfnisse eingegangen werden. Das Value Proposition Canvas kann des Weiteren auch zur Analyse von Zielgruppen verwendet werden.
 
 
