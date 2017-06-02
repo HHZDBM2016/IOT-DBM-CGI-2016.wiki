@@ -3,6 +3,7 @@
 > Einführung in die Thematik
 * Was ist das Internet of Things?
 * Projektaufgabe
+* IBM Bluemix
 
 > Analyse des Problems
 * Sensoren im Handy?
