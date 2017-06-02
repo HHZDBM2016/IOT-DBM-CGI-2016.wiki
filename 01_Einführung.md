@@ -33,5 +33,5 @@ Nach einer internen Abstimmung im Projektteam wurden drei Ideen favorisiert wobe
 
 * Peer / Friend Finder (Optimierung von Prozessen und Kommunikation durch Geolocating)
 * Schlafgesundheit (Diagnostik von Schlafapnoe)
-<b> * Happy Sleeping (Alarmsystem durch Nutzung alter Smart-Devices) </b>
+* <b> Happy Sleeping (Alarmsystem durch Nutzung alter Smart-Devices) </b>
 
