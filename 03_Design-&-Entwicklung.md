@@ -10,20 +10,21 @@ Dank HAPPY SLEEPING fühlt sich Emma wieder sich in ihrem zu Hause.
 
 # Minimum Viable Product
 
-MVP steht für Minimum Viable Product, was auf deutsch so viel bedeutet wie „ein Produkt mit den minimalen Anforderungen und Eigenschaften“.
+Das Minimum Viable Product (kurz:MVP), beschreibt ein Produkt mit den minimalen Anforderungen und Eigenschaften.
 Der grundlegende Gedanke bei der Erstellung eines MVP ist es, ein Produkt möglichst schnell mit nur den nötigsten Funktionen zu erstellen. 
-Jede weiterführende Funktion sollte beim MVP außen vorgelassen werden. Nur die Funktionen, die unbedingt nötig sind, um den eigentlichen Zweck des Produktes zu ermöglichen, werden eingebaut. Somit wird eine Menge Zeit, Arbeit und Geld gespart.
-Der Hauptgrund für das Entwickeln eines MVP ist das Minimieren von Risiko. Wenn man sich für den Weg entscheidet, ein vollwertiges Produkt zu entwickeln und zu veröffentlichen, so kann es zu einer Vielzahl von Problem kommen.
+Jede weiterführende Funktion wird beim MVP außen vorgelassen werden. Es werden nur diejenigen Funktionen, die unbedingt nötig sind, um den eigentlichen Zweck des Produktes zu ermöglichen, eingebaut. Dies führt zu einer Ressourcenersparnis in Bezug auf Zeit, Arbeit und Geld.
+Der Hauptgrund für das Entwickeln eines MVP ist das Minimieren von Risiken. Wenn man sich für den Weg entscheidet, ein vollwertiges Produkt zu entwickeln und zu veröffentlichen, so kann es zu einer Vielzahl von Problem kommen.
 
 ## Product Vision Board
-Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwicklung zum Ausdruck. Mit Hilfe eines Product Vision Board kann dieses Ziel sowie die wichtigsten Informationen zu Erreichung des Ziels gut sichtbar festgehalten werden.
+Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwicklung zum Ausdruck. Mit Hilfe eines Product Vision Board kann dieses Ziel sowie die wichtigsten Informationen zur Erreichung des Ziels gut sichtbar festgehalten werden.
 
 ## Lean Canvas Model
 Das Business Model Canvas  (kurz: BMC) hat sich zum Mittel der Wahl entwickelt, um das Geschäftsmodell und eine Startup Idee zu visualisieren und zu testen, ob diese auch unternehmerisch sinnvoll ist. Jede Idee braucht ein funktionierendes Geschäftsmodell, wenn sie sich langfristig halten und möglichst viele Menschen erreichen möchte.
 
 ## Value Proposition Canvas
-Der Value Proposition Canvas (kurz:VPC) liefert eine zusätzliche kundenzentrierte Komponente für den Business Model Canvas. Im Fokus liegt nun die Schöpfung von Wert und Nutzen für den Kunden.
-Hierbei werden die Zielgruppe systematisch betrachtet und es kann daher zielgerichtet auf Probleme und Bedürfnisse eingegangen werden. Der Canvas kann des Weiteren auch zur Analyse von Zielgruppen verwendet werden.
+Der Value Proposition Canvas (kurz:VPC) liefert eine zusätzliche kundenzentrierte Komponente für das Business Model Canvas. Im Fokus liegt nun die Schöpfung von Wert und Nutzen für den Kunden.
+Hierbei werden die Zielgruppe systematisch betrachtet und es kann daher zielgerichtet auf Probleme und Bedürfnisse eingegangen werden. Das Value Proposition Canvas kann des Weiteren auch zur Analyse von Zielgruppen verwendet werden.
+
 
 
 ## Business Process Modeling
