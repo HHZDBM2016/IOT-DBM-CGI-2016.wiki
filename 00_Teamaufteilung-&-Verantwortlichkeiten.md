@@ -35,7 +35,9 @@
 ## Sarah Fridrich
 > Verantwortlich für die Design Principles
 
->Unterstützung im Lean Canvas Model
+> Verantwortlich für Sensoren eines Smartphones
+
+> Unterstützung im Lean Canvas Model
 
 ## René Kurmann
 > Verantwortlich für das Business Process Model
