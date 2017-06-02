@@ -9,14 +9,14 @@
 * Nutzung als Sicherheitstool
 
 > Design und Entwicklung des Produkts
-*Use Case
-*Lean Canvas
-*Value Proposition Canvas
-*MVP
-*BPM
-*Design Principles
-*IoT Architektur
-*Geschäftsrelevanter Wert
+* Use Case
+* Lean Canvas
+* Value Proposition Canvas
+* MVP
+* BPM
+* Design Principles
+* IoT Architektur
+* Geschäftsrelevanter Wert
 
 > Prototypische Entwicklung des MVP mit Node Red
 * 
