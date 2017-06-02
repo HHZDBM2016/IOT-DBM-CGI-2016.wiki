@@ -1,11 +1,28 @@
 # Willkommen beim IOT-DBM-CGI-2016 wiki
 
-* Verantwortlichkeiten des Teams im Projekt
-* Einführung in die Thematik
-* Analyse des Problems
-* Design und Entwicklung des Produkts
-* Prototypische Entwicklung des MVP mit Node Red
-* Herausforderungen & Zukunftsperspektive
+> Einführung in die Thematik
+* Was ist das Internet of Things?
+* Projektaufgabe
+
+> Analyse des Problems
+* Sensoren im Handy?
+* Nutzung als Sicherheitstool
+
+> Design und Entwicklung des Produkts
+*Use Case
+*Lean Canvas
+*Value Proposition Canvas
+*MVP
+*BPM
+*Design Principles
+*IoT Architektur
+*Geschäftsrelevanter Wert
+
+> Prototypische Entwicklung des MVP mit Node Red
+* 
+
+>Herausforderungen & Zukunftsperspektive
+*
 
 ### Projektteam
 * Robin Begemann
