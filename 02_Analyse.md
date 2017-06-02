@@ -1,23 +1,101 @@
 # Studien zur Entwicklung von IoT 
 
+
+
 ![](https://infographic.statista.com/normal/infografik_2937_mit_dem_Internet_of_Things_verbundenen_Geraete_n.jpg)
 <b> Quelle: </b> [Statista] https://infographic.statista.com/normal/infografik_2937_mit_dem_Internet_of_Things_verbundenen_Geraete_n.jpg
 
 ![](https://s18.postimg.org/yr3i83vnd/statistic_id538008_prognose-zum-umsatz-mit-dem-i.png)
 <b> Quelle: </b> [Statista] https://de.statista.com/statistik/daten/studie/538008/umfrage/prognose-zum-umsatz-mit-dem-internet-der-dinge-in-deutschland/
 
+![](https://s12.postimg.org/xlbmv9e9p/Bildschirmfoto_2017-06-02_um_16.24.01.png)
+<b> Quelle: </b> [Statista] https://de.statista.com/statistik/studie/id/34576/dokument/marktprognosen-zum-internet-der-dinge-statista-dossier/
+
 
 # Benchmarking
 
+**MyFox**
+
+Punkten kann die innovative Security-Lösung durch Sensoren, die Einbrecher schon vor der eigentlichen Tat erkennen, woraufhin binnen Nanosekunden ein Alarm ausgelöst wird, der die Eindringlinge abschreckt - eine intelligente Alarmanlage für Ihre Sicherheit. Mit Nest Produkten kompatibel. Hat eigenen IFTTT Channel https://ifttt.com/myfox
+Home Alarm von Myfox beinhaltet neben einer Sirene auch einen Sensor für Fenster und Türen sowie einen Schlüsselanhänger, mit dem die Smart Home Alarmanlage deaktiviert werden kann.
+
+Zusätzliche Dienstleistungen: AXA Assistance / Somfy Protect für 9,90 €/Monat - Den Service kann man jederzeit und auch nur für einen begrenzten Zeitraum einfach per App dazu buchen.
+Nach Alarm kann Sicherheitspersonal über einen Anruf zum Haus/Wohnung geführt werden, die überprüft ob alles in Ordnung ist, dieser sichert wenn nötig bis zu 24 Stunden das Objekt 
+Abo wird abgeschlossen über die eigene App
+
+Vorteile: 
+* 		Simple Steuerung über App
+* 		 Kompatibel mit Nest
+* 		 IFTTT Channel
+* 		 Nachtsichtmodus
+* 		 Laute Alarmsirene
+* 		 Push-Benachrichtigung
+* 		 Hochwertige Verarbeitung
+* 		 Grundfunktionen ohne Internet möglich
+* 		 Notstrombetrieb möglich (Batterie)
+* 		 Kamera mit internen Speicher
+
+
+Kosten 279 Euro 
+
+
+Mögliche Regeln die es bisher gibt:
+* Schalte MyFox (MyFox Camera) ab, wenn du nach Hause kommst bzw. in die von deinem Zuhause kommst
+* Wenn MyFox eine Unregelmäßigkeit feststellt, sende mir eine Push Notification 
+* Wenn mein Android mit meinem Heimnetzwerk verbindet, deaktiviere MyFox 
+* Wenn MyFox eine Unregelmäßigkeit feststellt, ändere die Lichtfarbe im Haus auf rot und schicke mir eine SMS
+
+<b> Quelle: </b> [HomeAndSmart] (https://www.homeandsmart.de/myfox-alarmanlage-home-alarm-security-camera)
+
+**HomeMatic Alarmanlage**
+
+Sensoren für Türen und Fenster 
+Überwachungskameras, 
+ Türschloss von Homematic eQ-3 mit Zahlencode
+Fake-TV-System
+Glasbruchsensoren
+
+Verbindung zu zentraler Steuereinheit notwendig. Es kann zwar über Regeln Nachrichten ausspielen. Ist aber eher als ein Aufrüsten von bisherigen Alarmsystemen gedacht. Da es auch an eine zentrale Alarmanlage gekoppelt werden muss. Es kann nicht allein agieren ohne ein zentrales Alarmsystem. 
+
+**Canary Sicherheitssystem**
+
+Gerät: 
+Größe einer Getränkedose mit Sensoren ausgestattet: 
+Kamera, Mikro, Bewegungssensor, Beschleunigungssensor, Temperatur, Luftfeuchtigkeit, Sirene
+
+Das Gerät lässt sich manuell scharf stellen, oder aktiviert sich sobald alle Bewohner mit ihrem Smartphone das Haus verlassen haben. 
+Die aufgezeichneten Daten werden in der Cloud gespeichert. Es kann sofort auf die Kamera zugegriffen werden oder auf Videoaufzeichnungen, die in der Cloud bereit liegen. 
+Zusätzlich kann man Videoverläufe bis zu 30 Tage einsehen, wenn man ein entsprechendes Abo abschließt (ist aber kein muss).
+
+Kosten 159 Euro 
+Abo (Optimal) 5-30 Euro 
+
+Vorteil 
+alle Sensoren in einem Gerät, GPS-Aktivierung sobald Haus verlassen wird, IFTTT kompatibel, verschlüsselte Übertragung
+Nachteil: verwinkelte Wohnungen werden nicht voll erfasst, kein Notstrom, nur für Innenbereich, begrenzte Videoaufzeichnung ohne Abo
+
+<b> Quelle: </b> [HomeAndSmart] (https://www.homeandsmart.de/canary-smart-home-sicherheit)
+
+**SensFloor**
+
+Das SensFloor System ist ein textiles Underlay mit integrierter Mikroelektronik und Näherungssensoren. Auf einem Quadratmeter sind über 30 Sensoren verteilt und sorgen so dafür, dass jeder Schritt registriert und analysiert werden kann. Das System kann unter fast jeder Art von Bodenbelag verlegt werden, egal ob Laminat, PVC oder Parkett. Es ist gerade mal 2,5mm dick und fällt daher überhaupt nicht auf, wenn es einmal verlegt wurde.
+
+—> Kann auch als Alarmsystem genutzt werden
+—> ist eher für körperlich Eingeschränkte Menschen geeignet als alternative zum Notfallknopf
+—> befindet sich noch in der Entwicklung 
+
+<b> Quelle: </b> [HomeAndSmart] (https://www.homeandsmart.de/sensfloor-der-intelligente-sensorboden)
+
 # Sicherheitsrelevante Rahmenbedingungen der Zukunft
 
+Da die wenigstens IoT Anwendungen bisher verschlüsselt sind, aber ein hohes Sicherheitsrisiko bergen, ist es notwendig Sicherheitslücken vor der Veröffentlichung zu stopfen. 
 
-# Sensoren eines Smartphones
-Ein Smartphone weiß, im Gegensatz zu seinen Vorgängern von vor ein paar Jahren, viel mehr über seine Umgebung. Die heutigen Smartphones verfügen über eine Vielzahl an verschiedenen Sensoren, sogenannte Mikrosensoren. Diese Chips sind zwar nur einige Millimeter groß, verfügen allerdings über einen Prozessor und und einen Sensor. Der Sensor bestimmt die Umweltbedingungen und der Prozessor verarbeitet die erhobenen Daten. Alle Sensoren ermöglichen dem Smartphone besser auf die Bedürfnisse eines Benutzers einzugehen. 
-![Sensoren eines Smartphones](http://i1.wp.com/www.androidmag.de/wp-content/uploads/2013/09/s18.jpg)
+Die wichtigsten Bereiche darin sind: 
+- Netzwerk Sicherheit  —> Schutz und Sicherung des Netzwerks, das IoT-Geräte mit Back-End-Systemen im Internet verbindet.
+- Authentifizierung  —> Bereitstellung der Fähigkeit für Benutzer, ein IoT-Gerät zu authentifizieren, einschließlich der Verwaltung mehrerer Benutzer eines einzelnen Geräts
+- Verschlüsselung —> Verschlüsselung von Daten zwischen IoT-Edge-Geräten und Back-End-Systemen mit Standard-Kryptographie-Algorithmen um die Datenintegrität zu bewahren und Datenschnüffeln durch Hacker zu verhindern.
+- Public Key Infrastructure Zertifikat —> Bereitstellung von kompletten X.509-Digitalzertifikaten und kryptografischen Schlüssel- und Lebenszyklusfähigkeiten, einschließlich öffentlicher / privater Schlüsselgenerierung, -verteilung, -verwaltung und -sperrung.
+- Analytics —>  Sammeln, Aggregieren, Überwachen und Normalisieren von Daten von IoT-Geräten und Bereitstellung von umsetzbaren Berichten und Alarmierung auf spezifische Aktivitäten oder wenn Aktivitäten außerhalb der festgelegten Richtlinien liegen
+- Schnittstellen-Sicherheit —> Bereitstellung der Authentifizierung und Autorisierung von Datenbewegungen zwischen IoT-Geräten, Back-End-Systemen und Anwendungen mit dokumentierten REST-basierten APIs. Die API-Sicherheit ist für den Schutz der Integrität von Datenübertragungen zwischen Randgeräten und Back-End-Systemen unerlässlich, um sicherzustellen, dass nur autorisierte Geräte, Entwickler und Apps mit APIs kommunizieren sowie potenzielle Bedrohungen und Angriffe auf spezifische APIs erkennen.
 
-"Wenn Sie also zum Beispiel das Smartphone ans Ohr halten, dann schaltet sich der Bildschirm aus – und nimmt auch keine Eingaben mehr entgegen. Wenn Sie von drinnen nach draußen gehen, dann wird automatisch der Bildschirm heller, um sich besser gegen das Sonnenlicht durchsetzen zu können. Wenn Sie sich in der Nähe von Freunden oder von Geschäften mit Sonderangeboten befinden, dann macht das Smartphone Sie darauf aufmerksam. Und nicht zuletzt können Sie durch Neigen des Smartphones eine Vielzahl von Spielen wesentlich intuitiver und bequemer steuern, als wenn Sie dazu auf den Bildschirm tippen müssten."
-
-_Quelle: Wahre Sensibelchen: ein Überblick über wirklich alle Handy-Sensoren – auch über kaum bekannte http://androidmag.de/report/ein-wahres-sensibelchen-handy-sensoren/_
-
-
+<b> Quelle: </b> [Forbes] (https://www.forbes.com/sites/gilpress/2017/03/20/6-hot-internet-of-things-iot-security-technologies/#18efd9cb1b49) 
