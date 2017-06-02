@@ -16,7 +16,7 @@ Jede weiterführende Funktion sollte beim MVP außen vorgelassen werden. Nur die
 Der Hauptgrund für das Entwickeln eines MVP ist das Minimieren von Risiko. Wenn man sich für den Weg entscheidet, ein vollwertiges Produkt zu entwickeln und zu veröffentlichen, so kann es zu einer Vielzahl von Problemen kommen welche wiederum einen erhöhten Ressourceneinsatz erfordern.
 
 ## Product Vision Board
-Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwicklung zum Ausdruck. Mit Hilfe eines Product Vision Board kann dieses Ziel sowie die wichtigsten Informationen zu Erreichung des Ziels gut sichtbar festgehalten werden.
+Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwicklung zum Ausdruck. Mit Hilfe eines Product Vision Board kann dieses Ziel sowie die wichtigsten Informationen zur Erreichung des Ziels gut sichtbar festgehalten werden.
 
 ## Lean Canvas Model
 Das Business Model Canvas  (kurz: BMC) hat sich zum Mittel der Wahl entwickelt, um das Geschäftsmodell und eine Startup Idee zu visualisieren und zu testen, ob diese auch unternehmerisch sinnvoll ist. Jede Idee braucht ein funktionierendes Geschäftsmodell, wenn sie sich langfristig halten und möglichst viele Menschen erreichen möchte.
