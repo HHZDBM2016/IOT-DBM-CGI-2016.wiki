@@ -19,7 +19,7 @@ Diese Projektarbeit wird sich mit folgenden Prozessen beschäftigen:
 * Prototyp-Entwicklung (MVP)
 * Herausforderungen und Zukunftsperspektiven
 
-# Idee und Brainstorming 
+# Brainstorming 
 
 ![](https://s17.postimg.org/54xo65flr/Bildschirmfoto_2017-06-02_um_15.36.31.png)
 
@@ -35,3 +35,13 @@ Nach einer internen Abstimmung im Projektteam wurden drei Ideen favorisiert wobe
 * Schlafgesundheit (Diagnostik von Schlafapnoe)
 * <b> Happy Sleeping (Alarmsystem durch Nutzung alter Smart-Devices) </b>
 
+# Idee
+
+Die Idee zu der IoT-Anwendung ** Happy Sleeping ** basiert auf zwei Problemen. 
+
+Einerseits wird der Mensch heute durch die Nutzung des Internets immer mehr "gläsern". Seine Daten hinterlässt er immer und überall, da er durch mobile Devices auch immer online ist. Das Sicherheitsgefühl endet nicht in der digitalen Welt. Der digitale Fingerabdruck zeigt auch, wo sich der User gerade befindet. Eine einfache Chance für Kriminelle einzubrechen, wenn der Besitzer gerade unterwegs ist und sich durch ein ungesichertes W-LAN-Netz verraten hat, wo er sich gerade befindet. 
+
+Andererseits ist die digitale Revolution schon seit einigen Jahren fester Bestandteil in unserer Gesellschaft. Technologien sind schnell überholt und viele Konsumenten wechseln nach Ablauf ihrer Mobilfunkverträge nach ca. zwei Jahren das Smartphone (oder noch öfter). Meist funktionieren die alten Smartphones noch einwandfrei und liegen in der Schublade oder werden verschrottet. 
+
+** Happy Sleeping ** möchte einfach und kostengünstig eine Sicherheitslösung für das eigene Zuhause finden, aber nicht die teuren Infrastrukturen einer fest installierten Alarmanlage in Anspruch nehmen. ** Happy Sleeping ** nutzt vorhandene Smart-Devices, die mit schon lange mit einem Bewegungssensor ausgestattet sind. Wenn dieser Sensor ausgelöst wurde, wird automatisiert eine Push-Notification auf das aktuelle Smartphone gesendet. 
+Eine kostengünstige und einfache Lösung für die sicherheitsbewusste Privatperson mit einem schmalen Geldbeutel. 
