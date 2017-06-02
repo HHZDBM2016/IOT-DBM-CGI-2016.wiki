@@ -14,12 +14,24 @@ Das Thema dieser Projektaufgabe ist die Strukturen und Funktionsweisen von IoT z
 Als Ausgangspunkt dienen intelligente Geräte, die bereits seit einigen Jahren in der Gesellschaft Einzug gehalten haben: das Smartphone. Mittlerweile besitzen viele Menschen sogar mehrere Devices. EIn Smartphone verfügt über viele Sensoren, die für Anwendungen im IoT Bereich eingesetzt werden können. 
 
 Diese Projektarbeit wird sich mit folgenden Prozessen beschäftigen:
-- Analyse 
-- Design und Entwicklung
-- Prototyp-Entwicklung (MVP)
-- Herausforderungen und Zukunftsperspektiven
+* Analyse 
+* Design und Entwicklung
+* Prototyp-Entwicklung (MVP)
+* Herausforderungen und Zukunftsperspektiven
 
 # Idee und Brainstorming 
 
 ![](https://s17.postimg.org/54xo65flr/Bildschirmfoto_2017-06-02_um_15.36.31.png)
+
+Im Brainstorming Prozess zu Beginn der Ausarbeitungsphase wurden möglichst vielfältige Ideen gesammelt aus den Bereichen: 
+* Marketing
+* Health
+* Smart Home
+* Social 
+
+Nach einer internen Abstimmung im Projektteam wurden drei Ideen favorisiert wobei sich für die letzte Idee entschieden wurde: 
+
+* Peer / Friend Finder (Optimierung von Prozessen und Kommunikation durch Geolocating)
+* Schlafgesundheit (Diagnostik von Schlafapnoe)
+*** Happy Sleeping (Alarmsystem durch Nutzung alter Smart-Devices) **
 
