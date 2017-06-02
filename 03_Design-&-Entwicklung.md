@@ -43,7 +43,8 @@ Vor dem zu Bett gehen konfiguriert Emma, die alleinerziehende Mutter, die Applik
 * Manueller Vorrang: Die Intervention des Anwenders überschreibt automatische Einstellungen. Der manuelle Vorgang muss vom System erkannt und akzeptiert werden.
 
 * Rückkoppelung: Die Unsichtbarkeit darf nicht so weit gehen, dass die Zustände des Systems nicht mehr nachvollziehbar sind.
-Quelle: Ausgewählte Entwurfsprinzipien (Folie 39) http://kfrusrv1.reutlingen-university.de/moodle/mod/resource/view.php?id=7326
+
+_Quelle: Ausgewählte Entwurfsprinzipien (Folie 39) http://kfrusrv1.reutlingen-university.de/moodle/mod/resource/view.php?id=7326_
 
 ## Kernelemente der Software Security
 Integrität: Die Integrität eines System wird durch das Konzept gewährleistet, dass nur autorisierte Benutzer über autorisierte Methoden und Verfahren Informationen ändern könnnen.
