@@ -1,7 +1,7 @@
 # Geschäftsidee
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
 
-# Use Case
+## Use Case
 Die alleinerziehende Mutter Emma lebt mit ihrer kleinen Tochter am Rande eines Waldstücks in einer Einliegerwohnung. Die ungeschützte Terrassentür bereitet ihr ein wenig Sorge im Hinblick auf die steigende Rate von Wohnungseinbrüchen. Emma hat nicht viel Geld, kann sich daher keine Alarmanlage leisten. 
 Auf der Suche nach einer Alternative ist sie auf die neue HAPPY SLEEPING Technologie gestoßen, mit welcher sie einfach ihr altes Smartphone als Sicherheitshardware flexibel nutzen kann.
 Sie platziert es auf der Innenseite ihrer Terrassentür. Im Falle, dass die Tür aufgemacht wird, fällt das Smartphone um und löst einen Alarm auf ihrem aktuellen Smartphone aus. Somit kann Emma nachsehen was passiert ist oder direkt die Polizei alarmieren.
