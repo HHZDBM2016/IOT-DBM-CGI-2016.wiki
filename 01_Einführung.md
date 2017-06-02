@@ -37,7 +37,7 @@ Nach einer internen Abstimmung im Projektteam wurden drei Ideen favorisiert wobe
 
 # Idee
 
-Die Idee zu der IoT-Anwendung ** Happy Sleeping ** basiert auf zwei Problemen. 
+Die Idee zu der IoT-Anwendung **Happy Sleeping** basiert auf zwei Problemen. 
 
 Einerseits wird der Mensch heute durch die Nutzung des Internets immer mehr "gläsern". Seine Daten hinterlässt er immer und überall, da er durch mobile Devices auch immer online ist. Das Sicherheitsgefühl endet nicht in der digitalen Welt. Der digitale Fingerabdruck zeigt auch, wo sich der User gerade befindet. Eine einfache Chance für Kriminelle einzubrechen, wenn der Besitzer gerade unterwegs ist und sich durch ein ungesichertes W-LAN-Netz verraten hat, wo er sich gerade befindet. 
 
