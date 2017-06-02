@@ -1,5 +1,11 @@
-# Welcome to the IOT-DBM-CGI-2016 wiki
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+# Willkommen beim IOT-DBM-CGI-2016 wiki
+
+* Verantwortlichkeiten des Teams im Projekt
+* Einführung in die Thematik
+* Analyse des Problems
+* Design und Entwicklung des Produkts
+* Prototypische Entwicklung des MVP mit Node Red
+* Herausforderungen & Zukunftsperspektive
 
 ### Projektteam
 * Robin Begemann
