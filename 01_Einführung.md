@@ -21,5 +21,5 @@ Diese Projektarbeit wird sich mit folgenden Prozessen beschäftigen:
 
 # Idee und Brainstorming 
 
-![](http://www.directupload.net/file/d/4740/djiq4cro_png.htm)
+![](https://s17.postimg.org/54xo65flr/Bildschirmfoto_2017-06-02_um_15.36.31.png)
 
