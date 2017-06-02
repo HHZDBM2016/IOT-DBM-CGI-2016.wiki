@@ -10,7 +10,7 @@ Dank HAPPY SLEEPING fühlt sich Emma wieder sich in ihrem zu Hause.
 
 # Minimum Viable Product
 
-MVP steht für Minimum Viable Product, was auf deutsch so viel bedeutet wie „ein Produkt mit den minimalen Anforderungen und Eigenschaften“.
+Das Minimum Viable Product (kurz:MVP)beschreibt unser Produkt mit den minimalen Anforderungen und Eigenschaften.
 Der grundlegende Gedanke bei der Erstellung unseres MVP ist es, unser Produkt "Happy Sleeping" möglichst schnell mit nur den nötigsten Funktionen zu erstellen. 
 Jede weiterführende Funktion wird bei unserem MVP außen vorgelassen werden. Nur die Funktionen, die unbedingt nötig sind, um den eigentlichen Zweck des Produktes zu ermöglichen, werden eingebaut. Somit wird eine Menge Zeit, Arbeit und Geld gespart.
 Der Hauptgrund für das Entwickeln des MVP ist das Minimieren von Risiken. Wenn man sich für den Weg entscheidet, ein vollwertiges Produkt zu entwickeln und zu veröffentlichen, so kann es zu einer Vielzahl von Problem kommen.
