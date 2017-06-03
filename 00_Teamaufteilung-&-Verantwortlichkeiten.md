@@ -1,5 +1,11 @@
-# Team Business
-## Daniel Birich
+# Teamaufteilung
+Nach einer Abstimmung im Semester wurde gemeinsam beschlossen, dass die Projektaufgabe gemeinsam in einem Team bearbeitet werden soll. Um das Wissen aller Teilnehmer am Besten zu nutzen wurde eine Aufteilung in zwei Teams vorgenommen - dem Business und IT Team. Das Team Business erarbeitete dabei die Geschäftsidee und das Team IT beschäftigte sich mit der Entwicklung des Prototyps in IBM Bluemix.
+
+# Verantwortlichkeiten
+Nachfolgend werden die einzelnen Verantwortlichkeiten der Teams und der Teammitglieder aufgeschlüsselt.
+
+## Team Business
+### Daniel Birich
 > Verantwortlich für das Minimum Value Product Design
 
 > Verantwortlich für das Lean Canvas Model
@@ -9,7 +15,7 @@
 > Verantwortlich für den Use Case des Produkts
 
 
-## Vanessa Hermann
+### Vanessa Hermann
 > Verantwortlich für das Minimum Value Product Design
 
 > Verantwortlich für das Lean Canvas Model
@@ -18,7 +24,7 @@
 
 > Verantwortlich für den Use Case des Produkts
 
-## Torsten Kapeller
+### Torsten Kapeller
 > Verantwortlich für das Minimum Value Product Design
 
 > Verantwortlich für das Lean Canvas Model
@@ -29,30 +35,30 @@
 
 > Verantwortlich für die Design Principles
 
-## Robin Begemann
+### Robin Begemann
 > Verantwortlich für die Einführung
 
 > Verantwortlich für die Problemanalyse
 
-## Sarah Fridrich
+### Sarah Fridrich
 > Verantwortlich für die Design Principles
 
 > Verantwortlich für Sensoren eines Smartphones
 
 > Unterstützung im Lean Canvas Model
 
-## René Kurmann
+### René Kurmann
 > Verantwortlich für das Business Process Model
 
 >Unterstützung im Lean Canvas Model
 
-## Kilian Schlabach
+### Kilian Schlabach
 > Verantwortlich für das Business Process Model
 
 >Unterstützung im Lean Canvas Model
 
 
-# Team IT
+## Team IT
 
 Teammitglieder:
 * Florian Geiger
