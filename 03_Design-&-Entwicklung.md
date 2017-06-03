@@ -42,13 +42,16 @@ Design Prinzipien oder auch in englisch Design Principles sind Vorgaben, die bei
 _Quelle: Ausgewählte Entwurfsprinzipien (Folie 39) http://kfrusrv1.reutlingen-university.de/moodle/mod/resource/view.php?id=7326_
 
 ## Kernelemente der Software Security
-Integrität: Die Integrität eines System wird durch das Konzept gewährleistet, dass nur autorisierte Benutzer über autorisierte Methoden und Verfahren Informationen ändern könnnen.
+Die Happy Sleeping Applikation muss, um den Sicherheitsanforderungen zu genügen, die CIA-Schutzziele erfüllen. Diese CIA-Schutzziele beschreiben die drei wichtigsten Schutzziele in der Informationssicherheit:
+•	Confidentiality (Vertraulichkeit)
+•	Integrity (Integrität)
+•	Availability (Verfügbarkeit) 
+Von Vertraulichkeit kann dann gesprochen werden, wenn keine unautorisierte Informationsgewinnung möglich ist. Das bedeutet, dass die Informationen nur Befugten zugänglich sind.
+Das Schutzziel Integrität umfasst sowohl die Korrektheit der Daten (Datenintegrität) als auch die korrekte Funktionsweise des Systems (Systemintegrität). 
+Unter die Verfügbarkeit fällt der Grad der Funktionalität der informationstechnischen Systeme. Konkret bedeutet dies, dass die Systeme jederzeit betriebsbereit sein sollen und die Verarbeitung der Daten auch korrekt abläuft. 
+Bezogen auf unsere Applikation kommt vor allem dem Schutzziel Verfügbarkeit eine besondere Bedeutung zu. Die ständige Verfügbarkeit sowohl des Senders (altes Smartphone) als auch des Empfängers (neues Smartphone) muss durchgängig gegeben sein. Eine eingeschränkte Verfügbarkeit kann zu schwerwiegenden Folgen führen in dem z.B. ein Einbruch gar nicht oder zu spät erkannt wird.
+Die Schutzziele Vertraulichkeit und Integrität der Daten müssen zwar ebenfalls berücksichtigt werden, sind jedoch durch die Sicherheitsmechanismen, welche bereits in den Smartphones integriert sind, größtenteils erfüllt. Aufgrund der in den Smartphones installierten Sicherheitsmechanismen ist die Wahrscheinlichkeit einer Datenmanipulation bzw. ein unautorisierter Zugriff gering zu bewerten.
 
-Vertraulichkeit: Die Vertraulichkeit ist das Konzept, dass den unberechtigten Zugriff auf spezifische Informationen und Werkzeuge verhindert.
-
-Verfügbarkeit: Die Verfügbarkeit definiert, dass autorisierte Benutzer auf das System zugreifen können.
-
-_Quelle: 9 Software Security Design Principles https://dzone.com/articles/9-software-security-design_
 
 # IoT Architektur
 <a href="http://www.xup.in/dl,18432193/IOT_Architektur_IBIMB.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=18432193" border="0"></a>
