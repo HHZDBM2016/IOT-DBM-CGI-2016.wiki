@@ -65,11 +65,32 @@ Nachfolgend werden die einzelnen Verantwortlichkeiten der Teams und der Teammitg
 
 ## Team IT
 
-Teammitglieder:
-* Florian Geiger
-* Natalie Skender
-* Hauke Hummel
+### Florian Geiger
+> Verantwortlich für Anforderungs- und Machbarkeitsanalyse
 
-Das Team IT orientierte sich bei der Umsetzung des Prototypens zunächst am klassischen Wasserfallmodell. Im Rahmen der Umsetzung wurde jedoch auf Grund des Zeitrahmens auf eine Zuordnung spezifischer Arbeitspakete verzichtet und die anfallenden Gesamtaufgaben gemeinsam gelöst.
+> Verantwortlich für Erstellen der Bluemix App
 
-<a href="http://www.xup.in/dl,17259810/modell.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=17259810" border="0"></a>
+> Verantwortlich für Konfigurieren der Android App und Registrieren und Verbinden der Geräte
+
+> Verantwortlich für Design und Programmierung des Node-RED Flows
+
+### Hauke Hummel
+> Verantwortlich für Anforderungs- und Machbarkeitsanalyse
+
+> Verantwortlich für Erstellen der Bluemix App
+
+> Verantwortlich für Konfigurieren der Android App und Registrieren und Verbinden der Geräte
+
+> Verantwortlich für Design und Programmierung des Node-RED Flows
+
+### Natalie Skender
+> Verantwortlich für Anforderungs- und Machbarkeitsanalyse
+
+> Verantwortlich für Erstellen der Bluemix App
+
+> Verantwortlich für Konfigurieren der Android App und Registrieren und Verbinden der Geräte
+
+> Verantwortlich für Design und Programmierung des Node-RED Flows
+
+
+
