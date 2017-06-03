@@ -11,7 +11,7 @@ Dank HAPPY SLEEPING fühlt sich Emma wieder sich in ihrem zu Hause.
 Das Minimum Viable Product (kurz: MVP), beschreibt unser Produkt „Happy Sleeping“ mit den minimalen Anforderungen und Eigenschaften. Der grundlegende Gedanke bei der Erstellung unseres MVP ist es, ein Produkt möglichst schnell mit nur den nötigsten Funktionen zu erstellen. Jede weiterführende Funktion sollte beim MVP außen vorgelassen werden. Nur die Funktionen, die unbedingt nötig sind, um den eigentlichen Zweck des Produktes zu ermöglichen, werden eingebaut. Dies schont den Ressourceneinsatz in Bezug auf Zeit, Arbeit und Geld. Der Hauptgrund für das Entwickeln unseres MVP ist das Minimieren von Risiken. Wenn man sich für den Weg entscheidet, ein vollwertiges Produkt zu entwickeln und zu veröffentlichen, so kann es zu einer Vielzahl von Problemen kommen welche wiederum einen erhöhten Ressourceneinsatz erfordern.
 ## Product Vision Board
 Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwicklung zum Ausdruck. Mit Hilfe eines Product Vision Board kann dieses Ziel sowie die wichtigsten Informationen zur Erreichung des Ziels gut sichtbar festgehalten werden.
-![Product Vision Board](https://s9.postimg.org/ldo6vq4mn/Product_Vision_Board.jpg)
+![Product Vision Board](https://s22.postimg.org/eq72lpwn5/Product_Vision_Board.jpg)
 
 ## Lean Canvas Model
 Das Business Model Canvas  (kurz: BMC) hat sich zum Mittel der Wahl entwickelt, um das Geschäftsmodell und eine Startup Idee zu visualisieren und zu testen, ob diese auch unternehmerisch sinnvoll ist. Jede Idee braucht ein funktionierendes Geschäftsmodell, wenn sie sich langfristig halten und möglichst viele Menschen erreichen möchte.
@@ -21,7 +21,7 @@ Das Business Model Canvas  (kurz: BMC) hat sich zum Mittel der Wahl entwickelt, 
 Das Value Proposition Canvas (kurz: VPC) liefert eine zusätzliche kundenzentrierte Komponente für das Business Model Canvas. Im Fokus liegt nun die Schöpfung von Wert und Nutzen für den Kunden. Hierbei werden die Zielgruppe systematisch betrachtet und es kann daher zielgerichtet auf Probleme und Bedürfnisse eingegangen werden. In Bezug auf unser Produkt „Happy Sleeping“ werden hierzu die beiden Themengebiete Kundenprofil (Kundenaufgaben, Schmerz, Nutzen) und Werteversprechen (Produkte & Dienstleistungen, Schmerzkiller, Nutzenstifter) untersucht und näher beleuchtet. 
 ![Value Proposition Canvas](https://s23.postimg.org/wc4iazx2j/Value_Proposition_Canvas.jpg)
 
-## Business Process Modeling
+## Business Process Model
 
 Das BPM Modell zur Happy Sleeping Technologie ist in die vier Lanes IoT-Nutzer, Smartphone (Auslöser), Cloud-Plattform (Bluemix) und Smartphone II (Empfänger) aufgeteilt. 
 
