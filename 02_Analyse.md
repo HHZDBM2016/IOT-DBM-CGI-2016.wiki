@@ -13,7 +13,21 @@
 
 # Studien Nutzung von Smartphones 
 
-Studien wie viele Smartphones gibt es? Wie viele Abschlüsse? Wie viele hat jeder? Hochrechnnen? Eigene Umfrage?
+In Deutschland gibt es wesentlich mehr Handyverträge als Einwohner. 82 Millionen Menschen telefonieren über 107 Millionen Anschlüsse im Jahre 2012. Im Jahre 2016 gab es einen neuen Höchstwert von 130 Millionen Mobilfunkanschlüssen. Rund 40 Millionen dieser Abschlüsse (nur Vodafone und Telekom) sind Handyverträge mit einer Laufzeit von 24 Monaten. Das heißt 40 Millionen Nutzer erhalten durchschnittlich alle zwei Jahre ein neues Smartphone. Tendenz steigend. Mittlerweile nutzen 4 von 5 Einwohner in Deutschland ein Smartphone. Ebenfalls sind 4/5 der abgesetzen Smartphones in Deutschland auf Android-Basis. Diese Zahlen verdeutlichen, dass die Überkapazität von alten Smartphones, die steigende Nutzung und der erhöhte Abschluss von Verträgen zu einer ausreichenden Infrastruktur für unser IoT-Konzept zu <b> Happy Sleeping </b> führt. Die Marktführerschaft von Android-Produkten unterstützt unser Konzept, da wir momentan nur im Google Store verfügbar sein werden. 
+Im nachfolgenden Abschnitt sind einige Studien, die unsere Annahmen bestätigen und uns bestärken in diesem Geschäftsfeld aktiv zu werden. 
+
+<b> Quelle: </b> [Stati] 
+http://prepaid-vergleich-online.de/7057/mehr-als-125-millionen-handyvertraege-neuer-hoechststand-in-deutschland/
+
+![](http://de.statista.com/graphic/1/3907/mobilfunkanschluesse-in-deutschland.jpg)
+<b> Quelle: </b> [Statista] https://de.statista.com/statistik/daten/studie/3907/umfrage/mobilfunkanschluesse-in-deutschland/ 
+
+![](https://s14.postimg.org/9qze5zdc1/statistic_id585883_anteil-der-smartphone-nutzer-.png)
+<b> Quelle: </b> [Statista] https://de.statista.com/statistik/daten/studie/585883/umfrage/anteil-der-smartphone-nutzer-in-deutschland/
+
+![](https://s30.postimg.org/6qdwtxhep/statistic_id269593_marktanteil-von-android-am-sm.png)
+<b> Quelle: </b> [Statista] https://de.statista.com/statistik/daten/studie/269593/umfrage/marktanteil-von-android-am-smartphone-absatz-in-deutschland/
+
 
 # Benchmarking
 
