@@ -1,3 +1,11 @@
+<b>
+> In diesem Kapitel zeigen wir auf: </b>
+
+* IoT App in Bluemix erstellen
+* Hinzufügen des Geräts das MQTT Nachrichten an den IOT Server sendet
+* Installieren und Konfigurieren der Android App
+* Programmieren der Nachrichtenfluss-Logik in Node-RED
+
 # IoT App in Bluemix erstellen 
 
 1. Login auf der Bluemix Plattform oder Erstellen eines neuen Accounts (https://console.ng.bluemix.net/registration)
