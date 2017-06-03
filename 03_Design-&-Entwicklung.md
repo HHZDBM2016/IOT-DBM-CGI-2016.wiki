@@ -1,8 +1,18 @@
 # Geschäftsidee
 Nachfolgende wird die Geschäftsidee der IoT Applikation HAPPY SLEEPING erläutert. Bei dieser Applikation handelt es sich um eine Sicherheitslösung für Privatpersonen, die alte Smartphones für die Sensorüberwachung wiederverwendet. 
 
-Im weiteren Verlauf wird folgendes erläutet:
-
+<b>Im weiteren Verlauf wird folgendes erläutet:</b>
+* Use Case
+* Minimum Viable Product
+  * Product Vision Board
+  * Lean Canvas Model
+  * Value Proposition Canvas
+  * Business Process Model
+* Design Prinzipien
+  * Design Prinzipien für IoT Anwendungen
+  * Kernelemente der Software Sicherheit
+* IoT Architektur
+* Businessrelevanter Wert (nach E. Fleischer)
 
 ## Use Case
 Die alleinerziehende Mutter Emma lebt mit ihrer kleinen Tochter am Rande eines Waldstücks in einer Einliegerwohnung. Die ungeschützte Terrassentür bereitet ihr ein wenig Sorge im Hinblick auf die steigende Rate von Wohnungseinbrüchen. Emma hat nicht viel Geld, kann sich daher keine Alarmanlage leisten. 
@@ -46,8 +56,8 @@ Design Prinzipien oder auch in englisch Design Principles sind Vorgaben, die bei
 
 <b> Quelle: </b> [Unterlagen Decker] Ausgewählte Entwurfsprinzipien (Folie 39) http://kfrusrv1.reutlingen-university.de/moodle/mod/resource/view.php?id=7326
 
-### Kernelemente der Software Security
-Die Happy Sleeping Applikation muss, um den Sicherheitsanforderungen zu genügen, die CIA-Schutzziele erfüllen. Diese CIA-Schutzziele beschreiben die drei wichtigsten Schutzziele in der Informationssicherheit:
+### Kernelemente der Software Sicherheit
+Die HAPPY SLEEPING Applikation muss, um den Sicherheitsanforderungen zu genügen, die CIA-Schutzziele erfüllen. Diese CIA-Schutzziele beschreiben die drei wichtigsten Schutzziele in der Informationssicherheit:
 
 * Confidentiality (Vertraulichkeit)
 
