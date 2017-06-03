@@ -27,6 +27,8 @@
 
 > Verantwortlich für den Use Case des Produkts
 
+> Verantwortlich für die Design Principles
+
 ## Robin Begemann
 > Verantwortlich für die Einführung
 
