@@ -44,7 +44,9 @@ _Quelle: Ausgewählte Entwurfsprinzipien (Folie 39) http://kfrusrv1.reutlingen-u
 ## Kernelemente der Software Security
 Die Happy Sleeping Applikation muss, um den Sicherheitsanforderungen zu genügen, die CIA-Schutzziele erfüllen. Diese CIA-Schutzziele beschreiben die drei wichtigsten Schutzziele in der Informationssicherheit:
 •	Confidentiality (Vertraulichkeit)
+
 •	Integrity (Integrität)
+
 •	Availability (Verfügbarkeit) 
 Von Vertraulichkeit kann dann gesprochen werden, wenn keine unautorisierte Informationsgewinnung möglich ist. Das bedeutet, dass die Informationen nur Befugten zugänglich sind.
 
