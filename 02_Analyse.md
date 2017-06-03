@@ -45,7 +45,7 @@ http://prepaid-vergleich-online.de/7057/mehr-als-125-millionen-handyvertraege-ne
 
 Im folgenden Abschnitt haben wir einige ähnliche Sicherheitslösungen recherchiert, die sich auch auf Sicherheit im Heimbereich beziehen. Einige Anbieter verknüpfen ihre Leistungen mit einem zentralen Alarmsystem Zuhause, einige setzen auf Cloud-Lösungen und andere bieten nur die Gadgets, die in bestehende Systeme integriert werden können. Nachfolgend zeigen wir einige Anbieter mit ähnlicher Intention auf: 
 
-**MyFox**
+> **MyFox**
 
 Das Produkt MyFox punktet durch die innovative Security-Lösung durch Sensoren, die Einbrecher schon vor der eigentlichen Tat erkennen, woraufhin binnen Nanosekunden ein Alarm ausgelöst wird, der die Eindringlinge abschreckt. MyFox ist mit Nest Produkten kompatibel und hat sogar einen eigenen IFTTT Channel unter: https://ifttt.com/myfox
 
