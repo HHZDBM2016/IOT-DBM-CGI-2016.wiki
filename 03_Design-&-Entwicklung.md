@@ -39,7 +39,7 @@ Design Prinzipien oder auch in englisch Design Principles sind Vorgaben, die bei
 
 * Rückkoppelung: Die Unsichtbarkeit darf nicht so weit gehen, dass die Zustände des Systems nicht mehr nachvollziehbar sind.
 
-_Quelle: Ausgewählte Entwurfsprinzipien (Folie 39) http://kfrusrv1.reutlingen-university.de/moodle/mod/resource/view.php?id=7326_
+<b> Quelle: </b> [Unterlagen Decker] Ausgewählte Entwurfsprinzipien (Folie 39) http://kfrusrv1.reutlingen-university.de/moodle/mod/resource/view.php?id=7326
 
 ## Kernelemente der Software Security
 Die Happy Sleeping Applikation muss, um den Sicherheitsanforderungen zu genügen, die CIA-Schutzziele erfüllen. Diese CIA-Schutzziele beschreiben die drei wichtigsten Schutzziele in der Informationssicherheit:
