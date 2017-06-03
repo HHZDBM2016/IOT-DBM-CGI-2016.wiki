@@ -42,18 +42,20 @@ http://prepaid-vergleich-online.de/7057/mehr-als-125-millionen-handyvertraege-ne
 
 # Benchmarking
 
-Im folgenden Abschnitt haben wir einige ähnliche Sicherheitslösungen recherchiert, die sich auch auf Sicherheit im Heimbereich beziehen. Einige Anbieter verknüpfen ihre Leistungen mit einem zentralen Alarmsystem Zuhause, einige setzen auf Cloud-Lösungen und andere bieten nur die Gadgets, die in bestehen
+Im folgenden Abschnitt haben wir einige ähnliche Sicherheitslösungen recherchiert, die sich auch auf Sicherheit im Heimbereich beziehen. Einige Anbieter verknüpfen ihre Leistungen mit einem zentralen Alarmsystem Zuhause, einige setzen auf Cloud-Lösungen und andere bieten nur die Gadgets, die in bestehende Systeme integriert werden können. Nachfolgend zeigen wir einige Anbieter mit ähnlicher Intention auf: 
 
 **MyFox**
 
-Punkten kann die innovative Security-Lösung durch Sensoren, die Einbrecher schon vor der eigentlichen Tat erkennen, woraufhin binnen Nanosekunden ein Alarm ausgelöst wird, der die Eindringlinge abschreckt - eine intelligente Alarmanlage für Ihre Sicherheit. Mit Nest Produkten kompatibel. Hat eigenen IFTTT Channel https://ifttt.com/myfox
+Das Produkt MyFox punktet durch die innovative Security-Lösung durch Sensoren, die Einbrecher schon vor der eigentlichen Tat erkennen, woraufhin binnen Nanosekunden ein Alarm ausgelöst wird, der die Eindringlinge abschreckt. MyFox ist mit Nest Produkten kompatibel und hat sogar einen eigenen IFTTT Channel unter: https://ifttt.com/myfox
+
 Home Alarm von Myfox beinhaltet neben einer Sirene auch einen Sensor für Fenster und Türen sowie einen Schlüsselanhänger, mit dem die Smart Home Alarmanlage deaktiviert werden kann.
 
-Zusätzliche Dienstleistungen: AXA Assistance / Somfy Protect für 9,90 €/Monat - Den Service kann man jederzeit und auch nur für einen begrenzten Zeitraum einfach per App dazu buchen.
-Nach Alarm kann Sicherheitspersonal über einen Anruf zum Haus/Wohnung geführt werden, die überprüft ob alles in Ordnung ist, dieser sichert wenn nötig bis zu 24 Stunden das Objekt 
-Abo wird abgeschlossen über die eigene App
+<b> Zusätzliche Dienstleistungen: </b> 
+AXA Assistance / Somfy Protect für 9,90 €/Monat 
+Den Service kann man jederzeit und auch im begrenzten Zeitraum einfach per App dazu buchen.
+Falls der Alarm ausgelöst wird, kann Sicherheitspersonal über einen Anruf zum Haus/Wohnung geführt werden, die überprüft ob alles in Ordnung ist, dieser sichert wenn nötig bis zu 24 Stunden das Objekt. 
 
-Vorteile: 
+<b> Vorteile: </b>
 * 		Simple Steuerung über App
 * 		 Kompatibel mit Nest
 * 		 IFTTT Channel
@@ -69,7 +71,7 @@ Vorteile:
 Kosten 279 Euro 
 
 
-Mögliche Regeln die es bisher gibt:
+Mögliche Regeln die es bisher über IFTTT gibt:
 * Schalte MyFox (MyFox Camera) ab, wenn du nach Hause kommst bzw. in die von deinem Zuhause kommst
 * Wenn MyFox eine Unregelmäßigkeit feststellt, sende mir eine Push Notification 
 * Wenn mein Android mit meinem Heimnetzwerk verbindet, deaktiviere MyFox 
@@ -79,30 +81,37 @@ Mögliche Regeln die es bisher gibt:
 
 **HomeMatic Alarmanlage**
 
-Sensoren für Türen und Fenster 
-Überwachungskameras, 
- Türschloss von Homematic eQ-3 mit Zahlencode
-Fake-TV-System
-Glasbruchsensoren
+Dieses Produkt konzentiert sich eher auf die Hardware wie z.B. Sensoren für Türen und Fenster 
+Überwachungskameras, Türschloss mit Zahlencode, Fake-TV-System oder Glasbruchsensoren. 
 
-Verbindung zu zentraler Steuereinheit notwendig. Es kann zwar über Regeln Nachrichten ausspielen. Ist aber eher als ein Aufrüsten von bisherigen Alarmsystemen gedacht. Da es auch an eine zentrale Alarmanlage gekoppelt werden muss. Es kann nicht allein agieren ohne ein zentrales Alarmsystem. 
+Nachteilig ist, dass hier eine Verbindung zu einer zentralen Steuereinheit notwendig ist. Es kann zwar über Regeln Nachrichten ausspielen, ist aber eher als ein Aufrüsten von bisherigen Alarmsystemen gedacht, da es auch an eine zentrale Alarmanlage gekoppelt werden muss. Es kann nicht allein agieren ohne ein zentrales Alarmsystem. 
 
 **Canary Sicherheitssystem**
 
-Gerät: 
-Größe einer Getränkedose mit Sensoren ausgestattet: 
-Kamera, Mikro, Bewegungssensor, Beschleunigungssensor, Temperatur, Luftfeuchtigkeit, Sirene
+Hardware: 
+Es handelt sich um ein All-In-One-Product mit der Größe einer Getränkedose die mit Sensoren ausgestattet ist.
+Das kleine Gerät beinhaltet Kamera, Mikro, Bewegungssensor, Beschleunigungssensor, Temperatur, Luftfeuchtigkeit und Sirene. 
 
-Das Gerät lässt sich manuell scharf stellen, oder aktiviert sich sobald alle Bewohner mit ihrem Smartphone das Haus verlassen haben. 
-Die aufgezeichneten Daten werden in der Cloud gespeichert. Es kann sofort auf die Kamera zugegriffen werden oder auf Videoaufzeichnungen, die in der Cloud bereit liegen. 
+Das Gerät lässt sich manuell scharf stellen, oder aktiviert sich sobald alle Bewohner mit ihrem Smartphone das Haus verlassen haben. Die aufgezeichneten Daten werden in der Cloud gespeichert. Es kann sofort auf die Kamera zugegriffen werden oder auf Videoaufzeichnungen, die in der Cloud bereit liegen. 
 Zusätzlich kann man Videoverläufe bis zu 30 Tage einsehen, wenn man ein entsprechendes Abo abschließt (ist aber kein muss).
 
 Kosten 159 Euro 
 Abo (Optimal) 5-30 Euro 
 
-Vorteil 
-alle Sensoren in einem Gerät, GPS-Aktivierung sobald Haus verlassen wird, IFTTT kompatibel, verschlüsselte Übertragung
-Nachteil: verwinkelte Wohnungen werden nicht voll erfasst, kein Notstrom, nur für Innenbereich, begrenzte Videoaufzeichnung ohne Abo
+
+<b> Vorteile: </b>
+* 		alle Sensoren in einem Gerät
+* 		 Automatische Aktivierung bei Haus verlassen
+* 		 Manuelle Aktivierung möglich
+* 		IFTTT kompatibel
+* 		 verschlüsselte Übertragung
+
+<b> Nachteile: </b>
+* 		verwinkelte Wohnungen nicht voll erfasst
+* 		kein Notstrom
+* 		nur für den Innenbereich
+* 		Videoaufzeichnung begrenzt
+*		Abo notwendig für volle Aufzeichnung
 
 <b> Quelle: </b> [HomeAndSmart] (https://www.homeandsmart.de/canary-smart-home-sicherheit)
 
