@@ -58,8 +58,10 @@ Die zugrundeliegende IOT Architektur besteht aus vier Kernelementen:
 - IBM IoT Server: dient dem Hosting der Bluemix Plattform sowie der Übertragung der Daten zwischen IoT Starter App und 
                   Bluemix Plattform  
 - Bluemix Plattform und Bluemix App: dient dem Empfangen der Sensordaten via MQTT und fungiert als "Gehirn" mit 
-                                     hinterlegter Nachrichtenfluss-Logik; sendet Nachrichteninhalt über IoT Server an IoT 
-                                     Starter App  
+                                     hinterlegter Nachrichtenfluss-Logik; sendet Nachrichteninhalt über IoT Server an 
+                                     ausgewähltes Endgerät
+- Endgerät (z.B Smartphone, Laptop): dient rein als Empfangsgerät für die Alarm-Nachricht; wird per Mail-Protokoll 
+                                     übertragen 
 
 # Businessrelevanter Wert (nach E. Fleischer)
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
