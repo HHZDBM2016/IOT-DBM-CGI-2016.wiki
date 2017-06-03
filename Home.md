@@ -11,6 +11,7 @@
 * Studien zur Entwicklung von IoT
 * Benchmarking 
 * Sicherheitsrelevante Rahmenbedingungen der Zukunft
+* Sensoren eines Smartphones
 
 > <b> Design und Entwicklung des Produkts </b>
 * Geschäftsidee
