@@ -38,11 +38,11 @@ Das Value Proposition Canvas (kurz: VPC) liefert eine zusätzliche kundenzentrie
 
 ### Business Process Model
 
-Das BPM Modell zur Happy Sleeping Technologie ist in die vier Lanes IoT-Nutzer, Smartphone (Auslöser), Cloud-Plattform (Bluemix) und Smartphone II (Empfänger) aufgeteilt. 
+Das BPM Modell zur HAPPY SLEEPING Technologie ist in die vier Lanes IoT-Nutzer, Smartphone (Auslöser), Cloud-Plattform (Bluemix) und Smartphone II (Empfänger) aufgeteilt. 
 
-Vor dem zu Bett gehen konfiguriert Emma, die alleinerziehende Mutter, die Applikation Happy Sleeping auf ihrem Auslöser-Smartphone und platziert dies an der ungeschützten Terrassentüre. Fortan ist dieses Smartphone im Stand-By-Modus aktiv, um mit der eingebauten Sensorik auf Ereignisse zu reagieren (z. B. Türe geht auf, Smartphone wird gekippt). Die Bewegungsinformationen werden an die Plattform Bluemix übermittelt. Dort findet eine Auswertung der übermittelten Daten statt. Anschließend entscheidet ein Algorithmus darüber, ob es sich um ein positives oder negatives Ereignis handelt. Bei einem positiven Ergebnis sendet die Plattform Bluemix automatisch eine Aufforderung an das Empfänger-Smartphone. Hierbei handelt es sich um eine Push-Notification via Mail (Alarm). Daraufhin reagiert das Empfänger-Smartphone. Emma wacht auf und tötet unmittelbar den Einbrecher. Alle schauen sich an und sind glücklich. 
+Vor dem zu Bett gehen konfiguriert Emma, die alleinerziehende Mutter, die Applikation HAPPY SLEEPING auf ihrem Auslöser-Smartphone und platziert dies an der ungeschützten Terrassentüre. Fortan ist dieses Smartphone im Stand-By-Modus aktiv, um mit der eingebauten Sensorik auf Ereignisse zu reagieren (z. B. Türe geht auf, Smartphone wird gekippt). Die Bewegungsinformationen werden an die Plattform Bluemix übermittelt. Dort findet eine Auswertung der übermittelten Daten statt. Anschließend entscheidet ein Algorithmus darüber, ob es sich um ein positives oder negatives Ereignis handelt. Bei einem positiven Ergebnis sendet die Plattform Bluemix automatisch eine Aufforderung an das Empfänger-Smartphone. Hierbei handelt es sich um eine Push-Notification via Mail (Alarm). Daraufhin reagiert das Empfänger-Smartphone. Emma wacht auf und tötet unmittelbar den Einbrecher. Alle schauen sich an und sind glücklich. 
 
-![BPM - Happy Sleeping](https://s17.postimg.org/gn6bi2lul/BPM-_Modell_v1.0.png)
+![BPM - HAPPY SLEEPING](https://s17.postimg.org/gn6bi2lul/BPM-_Modell_v1.0.png)
 
 ## Design Prinzipien
 Design Prinzipien oder auch in englisch Design Principles sind Vorgaben, die bei der Produktentwicklung einbezogen werden sollten. Sie definieren eine Richtung für ein gemeinsames Ziel der Produktentwicklung. 
