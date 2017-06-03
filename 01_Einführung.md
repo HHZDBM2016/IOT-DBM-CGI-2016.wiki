@@ -1,11 +1,20 @@
 In unserer <b> Einführung </b> möchten wir einen kurzen Überblick und Definitionen über die relevanten Bereiche liefern. Zu einem beleuchten wir die Begriffe Internet of Things und Bluemix als übergeordnete Themen. Zum anderen geben wir einen kurzen Überblick, wie wir zu der Idee von <b> HAPPY SLEEPING </b> gekommen sind. Dies beinhaltet Projektaufgabe, Ideenfindung durch Brainstorming und das abschließende Ausdefinieren unserer konkreten Idee. 
 
-# Internet of Things
+<b>
+> In diesem Kapitel zeigen wir auf: </b>
+
+* Kurz-Definition: Internet of Things 
+* Kurz-Definition: IBM Bluemix
+* Projektaufgabe
+* Brainstorming
+* Finale Idee
+
+# Kurz-Definition: Internet of Things
 Das Internet of Things wird durch eine Kombination von Sensoren, Konnektivität, Menschen und Prozesse angetrieben. Es bietet Zugriff auf Informationen über Benutzer, Objekte und Prozesse in einer bisher unerreichbaren Ebene. Daten werden in Echtzeit erhoben und oft noch im IoT-Device verarbeitet. Dadurch werden tiefere Einblicke und ein detailliertes Verständnis in Prozessabläufen sowie Automatisierung und Optimierung ermöglicht. Smarte Gegenstände haben oft eine Art Mini-Computer im Device eingebaut. Die Objekte sind noch vollständig erkennbar und verwendbar, und die eingebetteten Computer ermöglichen Internetdienste. IoT-Devices müssen nicht zwingend über eine Verbindung zum Internet verfügen, es bietet aber ungeahnt viele Synergien. Zusätzliche Vorteile von eingebetteten Computern sind, das Erkennen von Umgebungen, Kommunikation mit anderen Gegenständen, die generelle Vernetzung mit anderen intelligenten Objekten und die Interaktion mit dem Menschen.
 
 <b>Quelle: </b> [IT Wissen] http://www.itwissen.info/definition/lexikon/Internet-of-things-IoT-Internet-der-Dinge.html 
 
-# IBM Bluemix
+# Kurz-Definition: IBM Bluemix
 Bluemix ist eine Cloud basierte Open-Standards Plattform für das Entwickeln, Betreiben und Verwalten von Anwendungen aller Art. Es ist eine Cloud-Plattform für die Erstellung von modernen Web- und mobilen Anwendungen. Mit Bluemix können Unternehmen Anwendungen entwerfen, erstellen und implementieren. Als Nutzer sind Sie für den eigentlichen Code und die Daten der eigenen Apps verantwortlich . Alles andere einer Anwendung, wie Laufzeiten, Middleware, Betriebssysteme, Virtualisierungen, Server, Speicher und Netzwerk verwaltet der Anbieter sprich Bluemix, d.h. Entwickler können schnell und unkompliziert ihre Entwicklungs_ideen ausprobieren und testen, ob mögliche Ideen umsetzbar sind. Dieses Konzept wird als Platform-as-a-Service (Paas) bezeichnet. Bluemix basiert auf Open-Source Technologien, Containern und virtuellen Maschinen. Durch diese Open-Standards stehen diverse Abstraktionsstufen für Entwickler zur Verfügung. Zudem vermeidet es eine Festlegung auf einen Anbieter (man spricht von Vendor Lock-in)  und ein Wechsel zu anderen Technologien und Lösungen gestaltet sich unkompliziert.
 
 <b>Quelle:</b> [Cloudikon] https://cloudikon.de/was-ist-bluemix/) [IBM] (https://www.ibm.com/de-de/marketplace/cloud-platform
@@ -37,7 +46,7 @@ Nach einer internen Abstimmung im Projektteam wurden drei Ideen favorisiert wobe
 * Schlafgesundheit (Diagnostik von Schlafapnoe)
 * <b> HAPPY SLEEPING (Alarmsystem durch Nutzung alter Smart-Devices) </b>
 
-# Idee
+# Finale Idee
 
 Die Idee zu der IoT-Anwendung **HAPPY SLEEPING** basiert auf zwei Problemen. 
 
