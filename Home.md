@@ -1,15 +1,16 @@
 # Willkommen bei der Happy AG
 
 > <b> Einführung in die Thematik </b>
-* Was ist das Internet of Things?
-* IBM Bluemix
+* Kurz-Definition: Internet of Things 
+* Kurz-Definition: IBM Bluemix
 * Projektaufgabe
 * Brainstorming
-* Idee
+* Finale Idee
 
 > <b> Analyse des Problems </b>
 * Studien zur Entwicklung von IoT
-* Benchmarking 
+* Studien zur Nutzung von Smartphones
+* Benchmarking
 * Sicherheitsrelevante Rahmenbedingungen der Zukunft
 * Sensoren eines Smartphones
 
