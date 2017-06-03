@@ -148,21 +148,25 @@ Die meisten IoT Anwendungen sind bisher unverschlüsselt und bergen ein hohes Si
  —> Bereitstellung der Fähigkeit für Benutzer, ein IoT-Gerät zu authentifizieren, einschließlich der Verwaltung mehrerer Benutzer eines einzelnen Geräts
 * <b> Verschlüsselung </b>
  —> Verschlüsselung von Daten zwischen IoT-Edge-Geräten und Back-End-Systemen mit Standard-Kryptographie-Algorithmen um die Datenintegrität zu bewahren und Datenschnüffeln durch Hacker zu verhindern.
-- Public Key Infrastructure Zertifikat —> Bereitstellung von kompletten X.509-Digitalzertifikaten und kryptografischen Schlüssel- und Lebenszyklusfähigkeiten, einschließlich öffentlicher / privater Schlüsselgenerierung, -verteilung, -verwaltung und -sperrung.
-- Analytics —>  Sammeln, Aggregieren, Überwachen und Normalisieren von Daten von IoT-Geräten und Bereitstellung von umsetzbaren Berichten und Alarmierung auf spezifische Aktivitäten oder wenn Aktivitäten außerhalb der festgelegten Richtlinien liegen
-- Schnittstellen-Sicherheit —> Bereitstellung der Authentifizierung und Autorisierung von Datenbewegungen zwischen IoT-Geräten, Back-End-Systemen und Anwendungen mit dokumentierten REST-basierten APIs. Die API-Sicherheit ist für den Schutz der Integrität von Datenübertragungen zwischen Randgeräten und Back-End-Systemen unerlässlich, um sicherzustellen, dass nur autorisierte Geräte, Entwickler und Apps mit APIs kommunizieren sowie potenzielle Bedrohungen und Angriffe auf spezifische APIs erkennen.
+* <b> Public Key Infrastructure Zertifikat </b> 
+ —> Bereitstellung von kompletten X.509-Digitalzertifikaten und kryptografischen Schlüssel- und Lebenszyklusfähigkeiten, einschließlich öffentlicher / privater Schlüsselgenerierung, -verteilung, -verwaltung und -sperrung.
+* <b> Analytics </b> 
+ —>  Sammeln, Aggregieren, Überwachen und Normalisieren von Daten von IoT-Geräten und Bereitstellung von umsetzbaren Berichten und Alarmierung auf spezifische Aktivitäten oder wenn Aktivitäten außerhalb der festgelegten Richtlinien liegen
+* <b> Schnittstellen-Sicherheit </b> 
+ —> Bereitstellung der Authentifizierung und Autorisierung von Datenbewegungen zwischen IoT-Geräten, Back-End-Systemen und Anwendungen mit dokumentierten REST-basierten APIs. Die API-Sicherheit ist für den Schutz der Integrität von Datenübertragungen zwischen Randgeräten und Back-End-Systemen unerlässlich, um sicherzustellen, dass nur autorisierte Geräte, Entwickler und Apps mit APIs kommunizieren sowie potenzielle Bedrohungen und Angriffe auf spezifische APIs erkennen.
 
 <b> Quelle: </b> [Forbes] (https://www.forbes.com/sites/gilpress/2017/03/20/6-hot-internet-of-things-iot-security-technologies/#18efd9cb1b49) 
 
 <b> Quelle: </b> [Forbes] (https://www.forbes.com/sites/gilpress/2017/03/20/6-hot-internet-of-things-iot-security-technologies/#18efd9cb1b49) 
 
 # Sensoren eines Smartphones
+
 Die Smartphones der heutigen Zeit wissen viel mehr über ihre Umgebung als die Handys von vor ein paar Jahren. Sie wissen wo sie sich befinden, wie hell ihre Umgebung ist (Lampen im Raum oder die Sonnen), ob sich das Gerät am Ohr befindet oder wie es gehalten wird (senkrecht, waagrecht, schief, etc.).
 
 ![Grafik Sensoren Smartphone](http://i1.wp.com/www.androidmag.de/wp-content/uploads/2013/09/s18.jpg)
 
-Durch diese Informationen kann das Smartphone besser auf die Bedürfnisse des Nutzer eingehen. Wird bespielsweise das Smartphone an das Ohr gehalten, schaltet es den Bildschirm aus und nimmt auch keine Eingaben mehr entgegen. Zudem erkennt das Smartphone ob es Drinnen oder Draußen genutzt wird und passt die Helligkeit des Bildschirms der Helligkeit der Umgebung an. Es macht den Nutzer auf Sonderangebote aufmerksam, wenn dieser sich in der Nähe eines Geschäfts befindet. Zudem kann durch das Neigen des Smartphones viele Spiele viel einfacher gesteuert werden als wenn der Nutzer auf dem Bildschirm tippt.
+Durch diese Informationen kann das Smartphone besser auf die Bedürfnisse des Nutzer eingehen. Wenn das Smartphone beispielsweise an das Ohr gehalten wird, schaltet es den Bildschirm aus und nimmt auch keine Eingaben mehr entgegen. Zudem erkennt das Smartphone ob es Drinnen oder Draußen genutzt wird und passt die Helligkeit des Bildschirms der Helligkeit der Umgebung an. Es macht den Nutzer auf Sonderangebote aufmerksam, wenn dieser sich in der Nähe eines Geschäfts befindet. Zudem kann durch das Neigen des Smartphones viele Spiele viel einfacher gesteuert werden als wenn der Nutzer auf dem Bildschirm tippt.
 
-Jedes Smartphone enthält etliche Sensoren, bei denen sich in der Regel um MEMS - also um Mikrosysteme handelt. Diese sind meist nur wenige Millimeter hoch und ihr Chip besteht aus einem Prozessor und Sensor. Der Sensor misst die Umweltbedingenen, wie beispielsweise die Temperatur oder Beschleunigung, und der Prozessor verarbeitet die gesammelten Daten. Dadurch kann der Chip diese Daten an das Smartphone weitergeben.
+Jedes Smartphone enthält etliche Sensoren, bei denen sich in der Regel um MEMS - also um Mikrosysteme handelt. Diese sind meist nur wenige Millimeter hoch und ihr Chip besteht aus einem Prozessor und Sensor. Der Sensor misst die Umweltbedingungen, wie beispielsweise die Temperatur oder Beschleunigung, und der Prozessor verarbeitet die gesammelten Daten. Dadurch kann der Chip diese Daten an das Smartphone weitergeben.
 
 <b> Quelle: </b> [Android Mag] Wahre Sensibelchen: ein Überblick über wirklich alle Handy-Sensoren – auch über kaum bekannte http://androidmag.de/report/ein-wahres-sensibelchen-handy-sensoren/
