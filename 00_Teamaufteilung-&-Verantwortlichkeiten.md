@@ -54,6 +54,8 @@
 
 # Team IT
 
+Teammitglieder: ## Florian Geiger, ## Natalie Skender, ## Hauke Hummel
+
 Das Team IT orientierte sich bei der Umsetzung des Prototypens zunächst am klassischen Wasserfallmodell. Im Rahmen der Umsetzung wurde jedoch auf Grund des Zeitrahmens auf eine Zuordnung spezifischer Arbeitspakete verzichtet und die anfallenden Gesamtaufgabe gemeinsam gelöst.
 
 <a href="http://www.xup.in/dl,17259810/modell.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=17259810" border="0"></a>
