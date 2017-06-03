@@ -2,6 +2,7 @@
 
 ## Team Business
 > Traction
+
 > Erweiterung Zielgruppe Unternehmen
 
 ## Team Entwicklung
