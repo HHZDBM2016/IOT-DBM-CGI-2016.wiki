@@ -1,7 +1,8 @@
 In unserem Kapitel **Analyse** beschäftigen wir uns zunächst mit allgemeinen Studien zu den Themen IoT und der Nutzung von Smartphones in Deutschland, da dies ein zentraler Ausgangspunkt für unser IoT-Arbeitsprojekt ist. Im Anschluss werden wir durch eine kleine Benchmarking-Analyse aufzeigen, welche ähnlichen Angebote es bisher auf dem Markt gibt zur Alarmsicherung mit Nutzung von vorhandener Hardware. Zum Schluss möchten wir noch auf ein Thema eingehen, welches in weiterer Zukunft für die gesamte Sparte IoT an Relevanz gewinnen wird: Sicherheit. Viele IoT Anwendungen sind nicht hinreichend geschützt. Besonders bei unserer Idee, die Schutz generieren soll, ist also ein weitsichtiger Blick auch in Bezug auf zukünftige Sicherheitsstandards notwendig. 
 
 <b>
-In diesem Kapitel zeigen wir auf: </b>
+> In diesem Kapitel zeigen wir auf: </b>
+
 * Studien zur Entwicklung von IoT
 * Studien zur Nutzung von Smartphones
 * Benchmarking
