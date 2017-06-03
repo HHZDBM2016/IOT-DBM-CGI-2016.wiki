@@ -1,3 +1,14 @@
+
+<b>
+> In diesem Kapitel zeigen wir auf: </b>
+
+* Geschäftsidee
+* Use Case
+* Minimum Viable Product
+* Design Prinzipien
+* IoT Architektur 
+* Businessrelevanter Wert (nach E. Fleischer)
+
 # Geschäftsidee
 Nachfolgende wird die Geschäftsidee der IoT Applikation HAPPY SLEEPING erläutert. Bei dieser Applikation handelt es sich um eine Sicherheitslösung für Privatpersonen, die alte Smartphones für die Sensorüberwachung wiederverwendet. 
 
