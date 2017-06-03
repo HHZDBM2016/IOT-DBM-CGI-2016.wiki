@@ -100,6 +100,7 @@ Die zugrundeliegende IOT Architektur besteht aus vier Kernelementen:
                                      übertragen 
 
 ## Businessrelevanter Wert (nach E. Fleischer)
+Die Gleichung nach Elgar Fleischer beschreibt wie die reale Welt mit Services einhergeht. Im Falle der HAPPY SLEEPING Anwendung dient das physikalische Objekt der Tür in der realen Welt einer Zugangskontrolle in Bezug auf den Service. Die integrative Verbindung der Tür mit der Trigger App (Smartphone mit Sensorik) führt dazu, dass der Nutzen des Services um die ALARM-Nachricht erweitert wird.    
 
 ![BPM - HAPPY SLEEPING](https://s17.postimg.org/gqmtjaizz/Fleischer_2.png)
 ![BPM - HAPPY SLEEPING](https://s22.postimg.org/ts6pkl6sh/Fleischer_1.png)
