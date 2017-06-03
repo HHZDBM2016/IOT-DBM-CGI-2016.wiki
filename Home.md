@@ -24,6 +24,7 @@
 * 
 
 > <b> Herausforderungen & Zukunftsperspektive </b>
-*
+* Herausforderungen für die IT & Business
+* Wie sieht das Geschäft in der Zukunft aus?
 
 
