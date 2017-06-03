@@ -1,4 +1,4 @@
-# Willkommen beim IOT-DBM-CGI-2016 wiki
+# Willkommen bei der Happy AG
 
 > <b> Einführung in die Thematik </b>
 * Was ist das Internet of Things?
