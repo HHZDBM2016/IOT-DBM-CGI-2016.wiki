@@ -10,11 +10,7 @@ Dank HAPPY SLEEPING fühlt sich Emma wieder sich in ihrem zu Hause.
 
 # Minimum Viable Product
 
-MVP steht für Minimum Viable Product, was auf deutsch so viel bedeutet wie „ein Produkt mit den minimalen Anforderungen und Eigenschaften“.
-Der grundlegende Gedanke bei der Erstellung eines MVP ist es, ein Produkt möglichst schnell mit nur den nötigsten Funktionen zu erstellen. 
-Jede weiterführende Funktion sollte beim MVP außen vorgelassen werden. Nur die Funktionen, die unbedingt nötig sind, um den eigentlichen Zweck des Produktes zu ermöglichen, werden eingebaut. Somit wird eine Menge Zeit, Arbeit und Geld gespart.
-Der Hauptgrund für das Entwickeln eines MVP ist das Minimieren von Risiko. Wenn man sich für den Weg entscheidet, ein vollwertiges Produkt zu entwickeln und zu veröffentlichen, so kann es zu einer Vielzahl von Problemen kommen welche wiederum einen erhöhten Ressourceneinsatz erfordern.
-
+Das Minimum Viable Product (kurz: MVP), beschreibt unser Produkt „Happy Sleeping“ mit den minimalen Anforderungen und Eigenschaften. Der grundlegende Gedanke bei der Erstellung unseres MVP ist es, ein Produkt möglichst schnell mit nur den nötigsten Funktionen zu erstellen. Jede weiterführende Funktion sollte beim MVP außen vorgelassen werden. Nur die Funktionen, die unbedingt nötig sind, um den eigentlichen Zweck des Produktes zu ermöglichen, werden eingebaut. Dies schont den Ressourceneinsatz in Bezug auf Zeit, Arbeit und Geld. Der Hauptgrund für das Entwickeln unseres MVP ist das Minimieren von Risiken. Wenn man sich für den Weg entscheidet, ein vollwertiges Produkt zu entwickeln und zu veröffentlichen, so kann es zu einer Vielzahl von Problemen kommen welche wiederum einen erhöhten Ressourceneinsatz erfordern.
 ## Product Vision Board
 Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwicklung zum Ausdruck. Mit Hilfe eines Product Vision Board kann dieses Ziel sowie die wichtigsten Informationen zur Erreichung des Ziels gut sichtbar festgehalten werden.
 ![Product Vision Board](https://s9.postimg.org/ldo6vq4mn/Product_Vision_Board.jpg)
