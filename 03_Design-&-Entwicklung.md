@@ -1,4 +1,9 @@
 # Geschäftsidee
+Nachfolgende wird die Geschäftsidee der IoT Applikation HAPPY SLEEPING erläutert. Bei dieser Applikation handelt es sich um eine Sicherheitslösung für Privatpersonen, die alte Smartphones für die Sensorüberwachung wiederverwendet. 
+
+Im weiteren Verlauf wird folgendes erläutet:
+
+
 ## Use Case
 Die alleinerziehende Mutter Emma lebt mit ihrer kleinen Tochter am Rande eines Waldstücks in einer Einliegerwohnung. Die ungeschützte Terrassentür bereitet ihr ein wenig Sorge im Hinblick auf die steigende Rate von Wohnungseinbrüchen. Emma hat nicht viel Geld, kann sich daher keine Alarmanlage leisten. 
 Auf der Suche nach einer Alternative ist sie auf die neue HAPPY SLEEPING Technologie gestoßen, mit welcher sie einfach ihr altes Smartphone als Sicherheitshardware flexibel nutzen kann.
