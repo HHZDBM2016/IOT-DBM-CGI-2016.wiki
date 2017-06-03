@@ -45,6 +45,7 @@ http://prepaid-vergleich-online.de/7057/mehr-als-125-millionen-handyvertraege-ne
 
 Im folgenden Abschnitt haben wir einige ähnliche Sicherheitslösungen recherchiert, die sich auch auf Sicherheit im Heimbereich beziehen. Einige Anbieter verknüpfen ihre Leistungen mit einem zentralen Alarmsystem Zuhause, einige setzen auf Cloud-Lösungen und andere bieten nur die Gadgets, die in bestehende Systeme integriert werden können. Nachfolgend zeigen wir einige Anbieter mit ähnlicher Intention auf: 
 
+
 > **MyFox**
 
 Das Produkt MyFox punktet durch die innovative Security-Lösung durch Sensoren, die Einbrecher schon vor der eigentlichen Tat erkennen, woraufhin binnen Nanosekunden ein Alarm ausgelöst wird, der die Eindringlinge abschreckt. MyFox ist mit Nest Produkten kompatibel und hat sogar einen eigenen IFTTT Channel unter: https://ifttt.com/myfox
@@ -69,35 +70,39 @@ Falls der Alarm ausgelöst wird, kann Sicherheitspersonal über einen Anruf zum 
 * 		 Kamera mit internen Speicher
 
 
-Kosten 279 Euro 
+<b> Kosten: </b> 279 Euro 
 
-
-Mögliche Regeln die es bisher über IFTTT gibt:
+<b> Mögliche Regeln die es bisher über IFTTT gibt: </b>
 * Schalte MyFox (MyFox Camera) ab, wenn du nach Hause kommst bzw. in die von deinem Zuhause kommst
 * Wenn MyFox eine Unregelmäßigkeit feststellt, sende mir eine Push Notification 
 * Wenn mein Android mit meinem Heimnetzwerk verbindet, deaktiviere MyFox 
 * Wenn MyFox eine Unregelmäßigkeit feststellt, ändere die Lichtfarbe im Haus auf rot und schicke mir eine SMS
 
+<b> Fazit: </b>
+Das Produkt steht in echter Konkurrenz zu unserem Produkt, zwar muss hier Hardware erworben werden, aber die vielen zusätzlichen Nutzen und die umfassende Hardware, könnte viele Benutzer dazu bewegen eine Investition zu tätigen. 
+
 <b> Quelle: </b> [HomeAndSmart] (https://www.homeandsmart.de/myfox-alarmanlage-home-alarm-security-camera)
 
-**HomeMatic Alarmanlage**
+> **HomeMatic Alarmanlage**
 
-Dieses Produkt konzentiert sich eher auf die Hardware wie z.B. Sensoren für Türen und Fenster 
+Dieses Produkt konzentriert sich eher auf die Hardware wie z.B. Sensoren für Türen und Fenster 
 Überwachungskameras, Türschloss mit Zahlencode, Fake-TV-System oder Glasbruchsensoren. 
 
-Nachteilig ist, dass hier eine Verbindung zu einer zentralen Steuereinheit notwendig ist. Es kann zwar über Regeln Nachrichten ausspielen, ist aber eher als ein Aufrüsten von bisherigen Alarmsystemen gedacht, da es auch an eine zentrale Alarmanlage gekoppelt werden muss. Es kann nicht allein agieren ohne ein zentrales Alarmsystem. 
+<b> Nachteilig </b> ist, dass hier eine Verbindung zu einer zentralen Steuereinheit notwendig ist. Es kann zwar über Regeln Nachrichten ausspielen, ist aber eher als ein Aufrüsten von bisherigen Alarmsystemen gedacht, da es auch an eine zentrale Alarmanlage gekoppelt werden muss. Es kann nicht allein agieren ohne ein zentrales Alarmsystem. 
 
-**Canary Sicherheitssystem**
+<b> Fazit: </b>
+Da es sich hier nur auf Hardware bezieht und ein zentrales System benötigt, verzichten wir an dieser Stelle auf eine nähere Betrachtung. 
 
-Hardware: 
+> **Canary Sicherheitssystem**
+
+<b> Hardware: </b> 
 Es handelt sich um ein All-In-One-Product mit der Größe einer Getränkedose die mit Sensoren ausgestattet ist.
 Das kleine Gerät beinhaltet Kamera, Mikro, Bewegungssensor, Beschleunigungssensor, Temperatur, Luftfeuchtigkeit und Sirene. 
 
 Das Gerät lässt sich manuell scharf stellen, oder aktiviert sich sobald alle Bewohner mit ihrem Smartphone das Haus verlassen haben. Die aufgezeichneten Daten werden in der Cloud gespeichert. Es kann sofort auf die Kamera zugegriffen werden oder auf Videoaufzeichnungen, die in der Cloud bereit liegen. 
 Zusätzlich kann man Videoverläufe bis zu 30 Tage einsehen, wenn man ein entsprechendes Abo abschließt (ist aber kein muss).
 
-Kosten 159 Euro 
-Abo (Optimal) 5-30 Euro 
+<b> Kosten: </b> 159 Euro; Abo-Option 5-30 Euro 
 
 
 <b> Vorteile: </b>
@@ -114,15 +119,21 @@ Abo (Optimal) 5-30 Euro
 * 		Videoaufzeichnung begrenzt
 *		Abo notwendig für volle Aufzeichnung
 
+<b> Fazit: </b>
+Interessantes Produkt, da sich unser Produkt in weiteren Iterationen dazu entwickeln soll, dass das System selbstständig erkennt, wenn Bewohner den Alarm auslösen und dieser dann deaktiviert wird. 
+
 <b> Quelle: </b> [HomeAndSmart] (https://www.homeandsmart.de/canary-smart-home-sicherheit)
 
-**SensFloor**
+> **SensFloor**
 
 Das SensFloor System ist ein textiles Underlay mit integrierter Mikroelektronik und Näherungssensoren. Auf einem Quadratmeter sind über 30 Sensoren verteilt und sorgen so dafür, dass jeder Schritt registriert und analysiert werden kann. Das System kann unter fast jeder Art von Bodenbelag verlegt werden, egal ob Laminat, PVC oder Parkett. Es ist gerade mal 2,5mm dick und fällt daher überhaupt nicht auf, wenn es einmal verlegt wurde.
 
-—> Kann auch als Alarmsystem genutzt werden
-—> ist eher für körperlich Eingeschränkte Menschen geeignet als alternative zum Notfallknopf
-—> befindet sich noch in der Entwicklung 
+* Kann auch als Alarmsystem genutzt werden
+* ist eher für körperlich Eingeschränkte Menschen geeignet als alternative zum Notfallknopf
+* befindet sich noch in der Entwicklung 
+
+<b> Fazit: </b>
+Interessant für uns, da unser MVP auch auf Sensoren setzt. Allerdings ist dieses Produkt noch in der Entwicklung und für eine andere Zielgruppe gedacht. Daher behalten wir das Produkt in Blick, aber es steht nicht in direkter Konkurrenz zu uns. 
 
 <b> Quelle: </b> [HomeAndSmart] (https://www.homeandsmart.de/sensfloor-der-intelligente-sensorboden)
 
