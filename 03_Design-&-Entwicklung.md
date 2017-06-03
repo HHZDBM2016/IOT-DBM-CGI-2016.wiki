@@ -51,7 +51,15 @@ Verfügbarkeit: Die Verfügbarkeit definiert, dass autorisierte Benutzer auf das
 _Quelle: 9 Software Security Design Principles https://dzone.com/articles/9-software-security-design_
 
 # IoT Architektur
-![](<a href="http://www.xup.in/dl,18432193/IOT_Architektur_IBIMB.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=18432193" border="0"></a>)
+<a href="http://www.xup.in/dl,18432193/IOT_Architektur_IBIMB.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=18432193" border="0"></a>
+
+Die zugrundeliegende IOT Architektur besteht aus vier Kernelementen: 
+- IoT Starter App auf Android Phone: dient dem Senden der Sensordaten via MQTT
+- IBM IoT Server: dient dem Hosting der Bluemix Plattform sowie der Übertragung der Daten zwischen IoT Starter App und 
+                  Bluemix Plattform  
+- Bluemix Plattform und Bluemix App: dient dem Empfangen der Sensordaten via MQTT und fungiert als "Gehirn" mit 
+                                     hinterlegter Nachrichtenfluss-Logik; sendet Nachrichteninhalt über IoT Server an IoT 
+                                     Starter App  
 
 # Businessrelevanter Wert (nach E. Fleischer)
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
