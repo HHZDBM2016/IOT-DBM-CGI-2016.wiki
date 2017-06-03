@@ -14,6 +14,7 @@ Nachfolgend werden die einzelnen Verantwortlichkeiten der Teams und der Teammitg
 
 > Verantwortlich für den Use Case des Produkts
 
+> Verantwortlich für Zukunftsperspektiven 
 
 ### Vanessa Hermann
 > Verantwortlich für das Minimum Value Product Design
@@ -23,6 +24,8 @@ Nachfolgend werden die einzelnen Verantwortlichkeiten der Teams und der Teammitg
 > Verantwortlich für das Value Proposition Canvas Model
 
 > Verantwortlich für den Use Case des Produkts
+
+> Verantwortlich für Zukunftsperspektiven 
 
 ### Torsten Kapeller
 > Verantwortlich für das Minimum Value Product Design
@@ -50,12 +53,14 @@ Nachfolgend werden die einzelnen Verantwortlichkeiten der Teams und der Teammitg
 ### René Kurmann
 > Verantwortlich für das Business Process Model
 
->Unterstützung im Lean Canvas Model
+> Unterstützung im Lean Canvas Model
 
 ### Kilian Schlabach
 > Verantwortlich für das Business Process Model
 
->Unterstützung im Lean Canvas Model
+> Verantwortlich für Zukunftsperspektiven 
+
+> Unterstützung im Lean Canvas Model
 
 
 ## Team IT
