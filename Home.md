@@ -21,7 +21,10 @@
 * Geschäftsrelevanter Wert
 
 > <b> Prototypische Entwicklung des MVP mit Node Red </b>
-* 
+* IoT App in Bluemix erstellen
+* Hinzufügen des Geräts das MQTT Nachrichten an den IOT Server sendet
+* Installieren und Konfigurieren der Android App
+* Programmieren der Nachrichtenfluss-Logik in Node-RED
 
 > <b> Herausforderungen & Zukunftsperspektive </b>
 * Herausforderungen für die IT & Business
