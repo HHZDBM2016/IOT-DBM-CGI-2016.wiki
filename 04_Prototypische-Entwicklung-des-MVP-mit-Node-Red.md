@@ -24,3 +24,15 @@
    070809101112 gewählt. Danach kann ein Token generiert oder selbstgewählt werden, in jedem Fall muss dieser notiert 
    werden, da es später keine Möglichkeit gibt ihn zu ändern oder anzeigen zu lassen. Dann Klick auf **Hinzufügen** 
 <a href="http://www.xup.in/dl,64123895/GeraeteID.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=64123895" border="0"></a>
+
+# Installieren und Konfigurieren der Android App
+
+Die IoT Starter App für Android wird einzig dafür genutzt, den Acceleration Sensor zu aktivieren und die Sensor Daten via MQTT an den IoT Server zu senden 
+1. Im Android Phone in den Sicherheitseinstellungen **Unknown Sources** aktivieren
+2. Im Browser die folgende URL eingeben: https://ibm.box.com/v/iotstarterapp-v2 , diese leitet weiter zum Download einer .apk Datei 
+3. Herunterladen und Installieren der Datei
+4. Öffnen der App, Klick auf **Skip tutorial**
+5. Eingeben der Informationen über die **Organization**, **Geräte-ID** und **Token** (Informationen wurden im Abschnitt "Hinzufügen des Geräts das MQTT Nachrichten an den IOT Server sendet" vergeben)
+
+6. Klick auf **Activate sensor** 
+
