@@ -101,5 +101,6 @@ Die zugrundeliegende IOT Architektur besteht aus vier Kernelementen:
 
 ## Businessrelevanter Wert (nach E. Fleischer)
 
-![BPM - HAPPY SLEEPING](https://s22.postimg.org/ts6pkl6sh/Fleischer_1.png)
 ![BPM - HAPPY SLEEPING](https://s17.postimg.org/gqmtjaizz/Fleischer_2.png)
+![BPM - HAPPY SLEEPING](https://s22.postimg.org/ts6pkl6sh/Fleischer_1.png)
+
