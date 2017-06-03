@@ -142,16 +142,12 @@ Interessant für uns, da unser MVP auch auf Sensoren setzt. Allerdings ist diese
 
 Die meisten IoT Anwendungen sind bisher unverschlüsselt und bergen ein hohes Sicherheitsrisiko. Es ist notwendig Sicherheitslücken vor der Veröffentlichung zu erkennen und zu beseitigen. Folgende Bereiche sind beim Einrichten von IoT-Anwendungen also dringend zu betrachten und weitestgehend umzusetzen für ein erfolgreiches Produkt: 
 
-* 		<b> Netzwerk Sicherheit </b>
- 		Schutz und Sicherung des Netzwerks, das IoT-Geräte mit Back-End-Systemen im Internet verbindet
-* 		 Automatische Aktivierung bei Haus verlassen
-* 		 Manuelle Aktivierung möglich
-* 		IFTTT kompatibel
-* 		 verschlüsselte Übertragung
-
-
-- Authentifizierung  —> Bereitstellung der Fähigkeit für Benutzer, ein IoT-Gerät zu authentifizieren, einschließlich der Verwaltung mehrerer Benutzer eines einzelnen Geräts
-- Verschlüsselung —> Verschlüsselung von Daten zwischen IoT-Edge-Geräten und Back-End-Systemen mit Standard-Kryptographie-Algorithmen um die Datenintegrität zu bewahren und Datenschnüffeln durch Hacker zu verhindern.
+* <b> Netzwerk Sicherheit </b>
+—> Schutz und Sicherung des Netzwerks, das IoT-Geräte mit Back-End-Systemen im Internet verbinden
+* <b> Authentifizierung </b> 
+ —> Bereitstellung der Fähigkeit für Benutzer, ein IoT-Gerät zu authentifizieren, einschließlich der Verwaltung mehrerer Benutzer eines einzelnen Geräts
+* <b> Verschlüsselung </b>
+ —> Verschlüsselung von Daten zwischen IoT-Edge-Geräten und Back-End-Systemen mit Standard-Kryptographie-Algorithmen um die Datenintegrität zu bewahren und Datenschnüffeln durch Hacker zu verhindern.
 - Public Key Infrastructure Zertifikat —> Bereitstellung von kompletten X.509-Digitalzertifikaten und kryptografischen Schlüssel- und Lebenszyklusfähigkeiten, einschließlich öffentlicher / privater Schlüsselgenerierung, -verteilung, -verwaltung und -sperrung.
 - Analytics —>  Sammeln, Aggregieren, Überwachen und Normalisieren von Daten von IoT-Geräten und Bereitstellung von umsetzbaren Berichten und Alarmierung auf spezifische Aktivitäten oder wenn Aktivitäten außerhalb der festgelegten Richtlinien liegen
 - Schnittstellen-Sicherheit —> Bereitstellung der Authentifizierung und Autorisierung von Datenbewegungen zwischen IoT-Geräten, Back-End-Systemen und Anwendungen mit dokumentierten REST-basierten APIs. Die API-Sicherheit ist für den Schutz der Integrität von Datenübertragungen zwischen Randgeräten und Back-End-Systemen unerlässlich, um sicherzustellen, dass nur autorisierte Geräte, Entwickler und Apps mit APIs kommunizieren sowie potenzielle Bedrohungen und Angriffe auf spezifische APIs erkennen.
