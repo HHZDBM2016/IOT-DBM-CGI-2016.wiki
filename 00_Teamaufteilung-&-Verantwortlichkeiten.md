@@ -54,7 +54,7 @@
 
 # Team IT
 
-**Teammitglieder: **
+Teammitglieder:
 * Florian Geiger
 * Natalie Skender
 * Hauke Hummel
