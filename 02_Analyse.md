@@ -1,4 +1,4 @@
-In unserem Kapitel **Analyse** beschäftigen wir uns zunächst mit allgemeinen Studien zu den Themen IoT und der Nutzung von Smartphones in Deutschland, da dies ein zentraler Ausgangspunkt für unser IoT-Arbeitsprojekt ist. Im Anschluss werden wir durch eine kleine Benchmarking-Analyse aufzeigen, welche ähnlichen Angebote es bisher auf dem Markt gibt zur Alarmsicherung mit Nutzung von vorhandener Hardware. Zum Schluss möchten wir noch auf ein Thema eingehen, welches in weiterer Zukunft für die gesamte Sparte IoT an Relevanz gewinnen wird: Sicherheit. Viele IoT Anwendungen sind nicht hinreichend geschützt. Besonders bei unserer Idee, die Schutz generieren soll, ist also ein weitsichtiger Blick auch in Bezug auf zukünftige Sicherheitsstandards notwendig. 
+In unserem Kapitel **Analyse** beschäftigen wir uns zunächst mit allgemeinen Studien zu den Themen IoT und der Nutzung von Smartphones in Deutschland, da dies ein zentraler Ausgangspunkt für unser IoT-Arbeitsprojekt ist. Im Anschluss werden wir durch eine kleine Benchmarking-Analyse aufzeigen, welche ähnlichen Angebote es bisher auf dem Markt gibt zur Alarmsicherung mit Nutzung von vorhandener Hardware. Zum Schluss möchten wir noch auf ein Thema eingehen, welches in weiterer Zukunft für die gesamte Sparte IoT an Relevanz gewinnen wird: Sicherheit. Viele IoT Anwendungen sind nicht hinreichend geschützt. Besonders bei unserer Idee, die Schutz generieren soll, ist also ein weitsichtiger Blick auch in Bezug auf zukünftige Sicherheitsstandards notwendig. Abschließend betrachten wir noch kurz die sensorischen Elemente bei Smartphones, da diese notwendig für unsere IoT-Anwendung sind.  
 
 <b>
 > In diesem Kapitel zeigen wir auf: </b>
@@ -7,6 +7,7 @@ In unserem Kapitel **Analyse** beschäftigen wir uns zunächst mit allgemeinen S
 * Studien zur Nutzung von Smartphones
 * Benchmarking
 * Sicherheitsrelevante Rahmenbedingungen der Zukunft
+* Sensoren eines Smartphones
 
 
 # Studien zur Entwicklung von IoT 
@@ -139,10 +140,16 @@ Interessant für uns, da unser MVP auch auf Sensoren setzt. Allerdings ist diese
 
 # Sicherheitsrelevante Rahmenbedingungen der Zukunft
 
-Da die wenigstens IoT Anwendungen bisher verschlüsselt sind, aber ein hohes Sicherheitsrisiko bergen, ist es notwendig Sicherheitslücken vor der Veröffentlichung zu stopfen. 
+Die meisten IoT Anwendungen sind bisher unverschlüsselt und bergen ein hohes Sicherheitsrisiko. Es ist notwendig Sicherheitslücken vor der Veröffentlichung zu erkennen und zu beseitigen. Folgende Bereiche sind beim Einrichten von IoT-Anwendungen also dringend zu betrachten und weitestgehend umzusetzen für ein erfolgreiches Produkt: 
 
-Die wichtigsten Bereiche darin sind: 
-- Netzwerk Sicherheit  —> Schutz und Sicherung des Netzwerks, das IoT-Geräte mit Back-End-Systemen im Internet verbindet.
+* 		<b> Netzwerk Sicherheit </b>
+ 		Schutz und Sicherung des Netzwerks, das IoT-Geräte mit Back-End-Systemen im Internet verbindet
+* 		 Automatische Aktivierung bei Haus verlassen
+* 		 Manuelle Aktivierung möglich
+* 		IFTTT kompatibel
+* 		 verschlüsselte Übertragung
+
+
 - Authentifizierung  —> Bereitstellung der Fähigkeit für Benutzer, ein IoT-Gerät zu authentifizieren, einschließlich der Verwaltung mehrerer Benutzer eines einzelnen Geräts
 - Verschlüsselung —> Verschlüsselung von Daten zwischen IoT-Edge-Geräten und Back-End-Systemen mit Standard-Kryptographie-Algorithmen um die Datenintegrität zu bewahren und Datenschnüffeln durch Hacker zu verhindern.
 - Public Key Infrastructure Zertifikat —> Bereitstellung von kompletten X.509-Digitalzertifikaten und kryptografischen Schlüssel- und Lebenszyklusfähigkeiten, einschließlich öffentlicher / privater Schlüsselgenerierung, -verteilung, -verwaltung und -sperrung.
