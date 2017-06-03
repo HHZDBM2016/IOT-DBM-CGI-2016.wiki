@@ -9,3 +9,18 @@
 5. Klick auf **Erstellen** 
 <a href="http://www.xup.in/dl,17717526/triggapp_ioftservice.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=17717526" border="0"></a>
 6. Klick auf **Internet of Things Platform Service**
+
+# Hinzufügen des Geräts das MQTT Nachrichten an den IOT Server sendet 
+
+1. Klick auf **Launch** um die Watson IoT Plattform zu starten 
+2. Eine Organization ID wird der App zugeordnet, diese ist nötig um später Geräte zu registrieren und mit dem IoT Server 
+   zu verbinden 
+<a href="http://www.xup.in/dl,56768974/OrgaID.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=56768974" border="0"></a>
+3. Im Menü links Klick auf **Geräte**, dann **Gerätetyp hinzufügen**. Die einzige zwingend notwendige Information ist der 
+   Name des Gerätetyps, bei Android Geräten **muss** diesesr "Android" lauten. Alle weiteren Eingeabefelder können 
+   übersprungen werden 
+4. Das MQTT Sender Gerät hinzufügen, den eben erstellten Gerätetyp auswählen und dem Gerät eine Geräte-ID zuweisen. Diese 
+   muss mindestens 12 Zeichen haben und kann bspw. die MAC-Adresse sein. In diesem Fall wurde 010203040506 sowie 
+   070809101112 gewählt. Danach kann ein Token generiert oder selbstgewählt werden, in jedem Fall muss dieser notiert 
+   werden, da es später keine Möglichkeit gibt ihn zu ändern oder anzeigen zu lassen. Dann Klick auf **Hinzufügen** 
+<a href="http://www.xup.in/dl,64123895/GeraeteID.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=64123895" border="0"></a>
