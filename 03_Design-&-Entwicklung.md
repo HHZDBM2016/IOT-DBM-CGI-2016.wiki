@@ -6,22 +6,22 @@ Sie platziert es auf der Innenseite ihrer Terrassentür. Im Falle, dass die Tür
 Dank HAPPY SLEEPING fühlt sich Emma wieder sich in ihrem zu Hause.  
 
 
-# Minimum Viable Product
+## Minimum Viable Product
 
 Das Minimum Viable Product (kurz: MVP), beschreibt unser Produkt „Happy Sleeping“ mit den minimalen Anforderungen und Eigenschaften. Der grundlegende Gedanke bei der Erstellung unseres MVP ist es, ein Produkt möglichst schnell mit nur den nötigsten Funktionen zu erstellen. Jede weiterführende Funktion sollte beim MVP außen vorgelassen werden. Nur die Funktionen, die unbedingt nötig sind, um den eigentlichen Zweck des Produktes zu ermöglichen, werden eingebaut. Dies schont den Ressourceneinsatz in Bezug auf Zeit, Arbeit und Geld. Der Hauptgrund für das Entwickeln unseres MVP ist das Minimieren von Risiken. Wenn man sich für den Weg entscheidet, ein vollwertiges Produkt zu entwickeln und zu veröffentlichen, so kann es zu einer Vielzahl von Problemen kommen welche wiederum einen erhöhten Ressourceneinsatz erfordern.
-## Product Vision Board
+### Product Vision Board
 Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwicklung zum Ausdruck. Mit Hilfe eines Product Vision Board kann dieses Ziel sowie die wichtigsten Informationen zur Erreichung des Ziels gut sichtbar festgehalten werden.
 ![Product Vision Board](https://s22.postimg.org/eq72lpwn5/Product_Vision_Board.jpg)
 
-## Lean Canvas Model
+### Lean Canvas Model
 Das Business Model Canvas  (kurz: BMC) hat sich zum Mittel der Wahl entwickelt, um das Geschäftsmodell und eine Startup Idee zu visualisieren und zu testen, ob diese auch unternehmerisch sinnvoll ist. Jede Idee braucht ein funktionierendes Geschäftsmodell, wenn sie sich langfristig halten und möglichst viele Menschen erreichen möchte.
 ![Lean Canvas Model](https://s11.postimg.org/hr0v8ydyb/Lean_Canvas.jpg)
 
-## Value Proposition Canvas
+### Value Proposition Canvas
 Das Value Proposition Canvas (kurz: VPC) liefert eine zusätzliche kundenzentrierte Komponente für das Business Model Canvas. Im Fokus liegt nun die Schöpfung von Wert und Nutzen für den Kunden. Hierbei werden die Zielgruppe systematisch betrachtet und es kann daher zielgerichtet auf Probleme und Bedürfnisse eingegangen werden. In Bezug auf unser Produkt „Happy Sleeping“ werden hierzu die beiden Themengebiete Kundenprofil (Kundenaufgaben, Schmerz, Nutzen) und Werteversprechen (Produkte & Dienstleistungen, Schmerzkiller, Nutzenstifter) untersucht und näher beleuchtet. 
 ![Value Proposition Canvas](https://s23.postimg.org/wc4iazx2j/Value_Proposition_Canvas.jpg)
 
-## Business Process Model
+### Business Process Model
 
 Das BPM Modell zur Happy Sleeping Technologie ist in die vier Lanes IoT-Nutzer, Smartphone (Auslöser), Cloud-Plattform (Bluemix) und Smartphone II (Empfänger) aufgeteilt. 
 
@@ -29,10 +29,10 @@ Vor dem zu Bett gehen konfiguriert Emma, die alleinerziehende Mutter, die Applik
 
 ![BPM - Happy Sleeping](https://s17.postimg.org/gn6bi2lul/BPM-_Modell_v1.0.png)
 
-# Design Prinzipien
+## Design Prinzipien
 Design Prinzipien oder auch in englisch Design Principles sind Vorgaben, die bei der Produktentwicklung einbezogen werden sollten. Sie definieren eine Richtung für ein gemeinsames Ziel der Produktentwicklung. 
 
-## Design Prinzipien für IoT Anwendungen
+### Design Prinzipien für IoT Anwendungen
 * Unsichtbarkeit: Die Technologie arbeitet im Hintergrund. Dies bedeutet, dass der Nutzer die Technologie nicht seperat und nicht zusätzlich zum Objekt verwendet. Zudem gibt es keine grafische Benutzeroberfläche.
 
 * Manueller Vorrang: Die Intervention des Anwenders überschreibt automatische Einstellungen. Der manuelle Vorgang muss vom System erkannt und akzeptiert werden.
@@ -41,7 +41,7 @@ Design Prinzipien oder auch in englisch Design Principles sind Vorgaben, die bei
 
 <b> Quelle: </b> [Unterlagen Decker] Ausgewählte Entwurfsprinzipien (Folie 39) http://kfrusrv1.reutlingen-university.de/moodle/mod/resource/view.php?id=7326
 
-## Kernelemente der Software Security
+### Kernelemente der Software Security
 Die Happy Sleeping Applikation muss, um den Sicherheitsanforderungen zu genügen, die CIA-Schutzziele erfüllen. Diese CIA-Schutzziele beschreiben die drei wichtigsten Schutzziele in der Informationssicherheit:
 
 * Confidentiality (Vertraulichkeit)
@@ -60,7 +60,7 @@ Bezogen auf unsere Applikation kommt vor allem dem Schutzziel Verfügbarkeit ein
 Die Schutzziele Vertraulichkeit und Integrität der Daten müssen zwar ebenfalls berücksichtigt werden, sind jedoch durch die Sicherheitsmechanismen, welche bereits in den Smartphones integriert sind, größtenteils erfüllt. Aufgrund der in den Smartphones installierten Sicherheitsmechanismen ist die Wahrscheinlichkeit einer Datenmanipulation bzw. ein unautorisierter Zugriff gering zu bewerten.
 
 
-# IoT Architektur
+## IoT Architektur
 <a href="http://www.xup.in/dl,18432193/IOT_Architektur_IBIMB.png/" target="_blank"><img src="http://www0.xup.in/exec/ximg.php?fid=18432193" border="0"></a>
 
 Die zugrundeliegende IOT Architektur besteht aus vier Kernelementen: 
@@ -73,5 +73,5 @@ Die zugrundeliegende IOT Architektur besteht aus vier Kernelementen:
 - Endgerät (z.B Smartphone, Laptop): dient rein als Empfangsgerät für die Alarm-Nachricht; wird per Mail-Protokoll 
                                      übertragen 
 
-# Businessrelevanter Wert (nach E. Fleischer)
+## Businessrelevanter Wert (nach E. Fleischer)
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
