@@ -19,7 +19,7 @@ Das Business Model Canvas  (kurz: BMC) hat sich zum Mittel der Wahl entwickelt, 
 
 ## Value Proposition Canvas
 Das Value Proposition Canvas (kurz: VPC) liefert eine zusätzliche kundenzentrierte Komponente für das Business Model Canvas. Im Fokus liegt nun die Schöpfung von Wert und Nutzen für den Kunden. Hierbei werden die Zielgruppe systematisch betrachtet und es kann daher zielgerichtet auf Probleme und Bedürfnisse eingegangen werden. In Bezug auf unser Produkt „Happy Sleeping“ werden hierzu die beiden Themengebiete Kundenprofil (Kundenaufgaben, Schmerz, Nutzen) und Werteversprechen (Produkte & Dienstleistungen, Schmerzkiller, Nutzenstifter) untersucht und näher beleuchtet. 
-![Value Proposition Canvas](https://s22.postimg.org/eq72lpwn5/Product_Vision_Board.jpg)
+![Value Proposition Canvas](https://s23.postimg.org/wc4iazx2j/Value_Proposition_Canvas.jpg)
 
 ## Business Process Modeling
 
@@ -43,11 +43,13 @@ _Quelle: Ausgewählte Entwurfsprinzipien (Folie 39) http://kfrusrv1.reutlingen-u
 
 ## Kernelemente der Software Security
 Die Happy Sleeping Applikation muss, um den Sicherheitsanforderungen zu genügen, die CIA-Schutzziele erfüllen. Diese CIA-Schutzziele beschreiben die drei wichtigsten Schutzziele in der Informationssicherheit:
+
 •	Confidentiality (Vertraulichkeit)
 
 •	Integrity (Integrität)
 
 •	Availability (Verfügbarkeit) 
+
 Von Vertraulichkeit kann dann gesprochen werden, wenn keine unautorisierte Informationsgewinnung möglich ist. Das bedeutet, dass die Informationen nur Befugten zugänglich sind.
 
 Das Schutzziel Integrität umfasst sowohl die Korrektheit der Daten (Datenintegrität) als auch die korrekte Funktionsweise des Systems (Systemintegrität). 
