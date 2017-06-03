@@ -7,12 +7,12 @@
 * Brainstorming
 * Idee
 
-> Analyse des Problems
+> <b> Analyse des Problems </b>
 * Studien zur Entwicklung von IoT
 * Benchmarking 
 * Sicherheitsrelevante Rahmenbedingungen der Zukunft
 
-> Design und Entwicklung des Produkts
+> <b> Design und Entwicklung des Produkts </b>
 * Geschäftsidee
 * Minimum Value Product
 * Business Process Model
@@ -20,10 +20,10 @@
 * IoT Architektur
 * Geschäftsrelevanter Wert
 
-> Prototypische Entwicklung des MVP mit Node Red
+> <b> Prototypische Entwicklung des MVP mit Node Red </b>
 * 
 
->Herausforderungen & Zukunftsperspektive
+> <b> Herausforderungen & Zukunftsperspektive </b>
 *
 
 
