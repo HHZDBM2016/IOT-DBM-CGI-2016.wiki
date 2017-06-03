@@ -2,7 +2,7 @@
 # Geschäftsidee
 Nachfolgende wird die Geschäftsidee der IoT Applikation HAPPY SLEEPING erläutert. Bei dieser Applikation handelt es sich um eine Sicherheitslösung für Privatpersonen, die alte Smartphones für die Sensorüberwachung wiederverwendet. 
 
-<b>Im weiteren Verlauf wird folgendes erläutet:</b>
+<b>Im weiteren Verlauf dieses Kapitels wird folgendes erläutet:</b>
 * Use Case
 * Minimum Viable Product
   * Product Vision Board
