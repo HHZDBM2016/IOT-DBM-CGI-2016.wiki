@@ -47,8 +47,11 @@ Die Happy Sleeping Applikation muss, um den Sicherheitsanforderungen zu genügen
 •	Integrity (Integrität)
 •	Availability (Verfügbarkeit) 
 Von Vertraulichkeit kann dann gesprochen werden, wenn keine unautorisierte Informationsgewinnung möglich ist. Das bedeutet, dass die Informationen nur Befugten zugänglich sind.
+
 Das Schutzziel Integrität umfasst sowohl die Korrektheit der Daten (Datenintegrität) als auch die korrekte Funktionsweise des Systems (Systemintegrität). 
+
 Unter die Verfügbarkeit fällt der Grad der Funktionalität der informationstechnischen Systeme. Konkret bedeutet dies, dass die Systeme jederzeit betriebsbereit sein sollen und die Verarbeitung der Daten auch korrekt abläuft. 
+
 Bezogen auf unsere Applikation kommt vor allem dem Schutzziel Verfügbarkeit eine besondere Bedeutung zu. Die ständige Verfügbarkeit sowohl des Senders (altes Smartphone) als auch des Empfängers (neues Smartphone) muss durchgängig gegeben sein. Eine eingeschränkte Verfügbarkeit kann zu schwerwiegenden Folgen führen in dem z.B. ein Einbruch gar nicht oder zu spät erkannt wird.
 Die Schutzziele Vertraulichkeit und Integrität der Daten müssen zwar ebenfalls berücksichtigt werden, sind jedoch durch die Sicherheitsmechanismen, welche bereits in den Smartphones integriert sind, größtenteils erfüllt. Aufgrund der in den Smartphones installierten Sicherheitsmechanismen ist die Wahrscheinlichkeit einer Datenmanipulation bzw. ein unautorisierter Zugriff gering zu bewerten.
 
