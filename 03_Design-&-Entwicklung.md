@@ -15,7 +15,7 @@ Die Produktvision bringt das gemeinsame, übergreifende Ziel der Produktentwickl
 
 ### Lean Canvas Model
 Das Business Model Canvas  (kurz: BMC) hat sich zum Mittel der Wahl entwickelt, um das Geschäftsmodell und eine Startup Idee zu visualisieren und zu testen, ob diese auch unternehmerisch sinnvoll ist. Jede Idee braucht ein funktionierendes Geschäftsmodell, wenn sie sich langfristig halten und möglichst viele Menschen erreichen möchte.
-![Lean Canvas Model](https://s11.postimg.org/hr0v8ydyb/Lean_Canvas.jpg)
+![Lean Canvas Model](https://s2.postimg.org/x858e0jo9/Business_Model_Canvas.jpg)
 
 ### Value Proposition Canvas
 Das Value Proposition Canvas (kurz: VPC) liefert eine zusätzliche kundenzentrierte Komponente für das Business Model Canvas. Im Fokus liegt nun die Schöpfung von Wert und Nutzen für den Kunden. Hierbei werden die Zielgruppe systematisch betrachtet und es kann daher zielgerichtet auf Probleme und Bedürfnisse eingegangen werden. In Bezug auf unser Produkt „Happy Sleeping“ werden hierzu die beiden Themengebiete Kundenprofil (Kundenaufgaben, Schmerz, Nutzen) und Werteversprechen (Produkte & Dienstleistungen, Schmerzkiller, Nutzenstifter) untersucht und näher beleuchtet. 
