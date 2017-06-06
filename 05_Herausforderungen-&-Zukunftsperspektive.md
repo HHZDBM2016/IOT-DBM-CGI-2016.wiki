@@ -9,11 +9,11 @@
 Im Hinblick auf die ständige Weiterentwicklung in weiteren Iterationen haben sich die beiden Teams auf jeweils drei Herausforderungen fokussiert. Im Team Business steht vor allem die zukünftige Generierung von Umsatz im Vordergrund. Das Team Entwicklung muss sich, wie auch schon in der Analyse näher betrachtet, besonders mit dem Thema Security auseinandersetzen, um eine hohe Qualität zu gewährleisten. 
 
 ## Team Business
-> Traction
+> Traction erreichen
 
-> Erweiterung Zielgruppe Unternehmen
+> Erweiterung Zielgruppe auf Unternehmen
 
-> Cashflow Management
+> Cashflow Management 
 
 
 ## Team Entwicklung
